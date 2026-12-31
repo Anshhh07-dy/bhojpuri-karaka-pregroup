@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+bhojpuri_public_data/
+bhojpuri_qnlp_outputs/

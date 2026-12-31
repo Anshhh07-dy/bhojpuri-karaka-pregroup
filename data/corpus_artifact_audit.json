@@ -1,0 +1,774 @@
+{
+  "ud_bhojpuri_bhtb": {
+    "raw_sentences": 357,
+    "unique_sentences": 268,
+    "duplicate_sentences": 89,
+    "raw_tokens": 6665,
+    "unique_tokens": 5085,
+    "non_projective_unique": 39,
+    "non_projective_unique_pct": 14.6,
+    "hindi_cue_baseline_sents": 31,
+    "hindi_cue_baseline_pct": 11.6,
+    "perf_trans_with_ne": 0,
+    "perf_trans_without_ne": 27,
+    "ne_hits": [
+      {
+        "sent_id": "f1-26",
+        "text": "एह में दयाशंकर तिवारी , भालचंद्र त्रिपाठी , कमलेश राय , भगवती प्रसाद द्विवेदी , शशि प्रेमदेव , प्रकाश उदय , कन्हैया पाण्डेय , शत्रुघ्न पाण्डेय , विजय मिश्र , शिवजी पाण्डेय रसराज , नवचन्द तिवारी , बी एल शर्मा मृदुल , विजय शंकर पाण्डेय , हीरालाल हीरा , शिवपूजन लाल विद्यार्थी , अशोक तिवारी , अशोक द्विवदी , त्रिभुवन प्रसाद सिंह प्रीतम , गिरिधर , जनार्दन राय ने काव्य पाठ किया ।",
+        "upos": "ADP",
+        "deprel": "case",
+        "hindi_cue": true,
+        "bho_cue": true
+      }
+    ],
+    "ko_hits": [],
+    "erg_feat_hits": [
+      {
+        "sent_id": "f1-62",
+        "form": "आपने",
+        "deprel": "nsubj",
+        "feats": "Case=Acc,Erg|Number=Sing|Person=2|Polite=Form|PronType=Prs"
+      },
+      {
+        "sent_id": "f2-16",
+        "form": "ओतने",
+        "deprel": "nmod",
+        "feats": "Case=Acc,Erg|Number=Sing|Person=2|Polite=Form|PronType=Prs"
+      },
+      {
+        "sent_id": "f2-75",
+        "form": "माने",
+        "deprel": "compound",
+        "feats": "Case=Acc,Erg|Number=Sing|Person=2|Polite=Form|PronType=Prs"
+      },
+      {
+        "sent_id": "f3-50",
+        "form": "हम",
+        "deprel": "nsubj",
+        "feats": "Case=Acc,Erg|Number=Sing|Person=1|PronType=Prs"
+      }
+    ],
+    "ka_upos": {
+      "ADP": 55,
+      "PRON": 1
+    },
+    "ka_xpos": {
+      "PSP": 55,
+      "PR_PRQ": 1
+    },
+    "ke_xpos": {
+      "PSP": 356,
+      "PR_PRQ": 1
+    },
+    "ke_case_head_deprel": {
+      "nmod": 274,
+      "nsubj": 21,
+      "compound": 13,
+      "obl": 8,
+      "iobj": 4,
+      "det": 3,
+      "xcomp": 3,
+      "amod": 3,
+      "root": 2,
+      "discourse": 1,
+      "ccomp": 1,
+      "nummod": 1,
+      "conj": 1,
+      "obj": 1,
+      "acl": 1
+    },
+    "word_orders_unique": {
+      "SOV": 27,
+      "OSV": 4,
+      "SOVI": 2,
+      "SVO": 1,
+      "VSO": 1
+    },
+    "non_sov_details": [
+      {
+        "sent_id": "f1-17",
+        "pattern": "SVO",
+        "subj": "खातिर",
+        "obj": "आवे",
+        "iobj": null,
+        "root": "बा",
+        "root_upos": "VERB",
+        "text": "एकरा के कानूनी रूप से सकार लिहल जाव एह खातिर जरूरी बा कि भोजपुरी में हर तरह के लेखन सामने आवे ।"
+      },
+      {
+        "sent_id": "f1-27",
+        "pattern": "SOVI",
+        "subj": "सिंह",
+        "obj": "कविता",
+        "iobj": "सुनेवालन",
+        "root": "सुना",
+        "root_upos": "VERB",
+        "text": "सम्मेलन में डा. नीरज सिंह , डा. जयकांत सिंह , डा. ब्रजभूषण डा. रघुवंशमणि पाठक आदि करुण , शुभचिन्तक कलंकी आपन आपन कविता सुना के तरह तरह के रस के सवाद सुनेवालन के चखवले ।"
+      },
+      {
+        "sent_id": "f2-15",
+        "pattern": "VSO",
+        "subj": "लेखक",
+        "obj": "प्रवृत्ति",
+        "iobj": null,
+        "root": "बा",
+        "root_upos": "VERB",
+        "text": "दोसर विशेषता बा लेखक के व्यंग्य - विनोद के प्रवृत्ति ।"
+      },
+      {
+        "sent_id": "f2-49",
+        "pattern": "OSV",
+        "subj": "बिना",
+        "obj": "जाइत",
+        "iobj": null,
+        "root": "बतवले",
+        "root_upos": "VERB",
+        "text": "अभी इनकर ध्यान ओह पर जाइत कि ओकरा पहिलहीं ओकर स्टेशन आ गइल आ बिना कुछ बतवले चुपचाप उतरि गइल ।"
+      },
+      {
+        "sent_id": "f2-59",
+        "pattern": "OSV",
+        "subj": "हमनी",
+        "obj": "पढाई",
+        "iobj": null,
+        "root": "भावल",
+        "root_upos": "VERB",
+        "text": "पढाई हमनी के अतना भावल कि ओह दौरान केहूँ के मोबाइल ऑन ना रहत रहे , ढेर से ढेर साइलेंट मोड में आ टॉयलेट जाए के त केहूँ नाँवे ना लेइ , डर रहे कि कुछ छूटि जाई ।"
+      },
+      {
+        "sent_id": "f2-68",
+        "pattern": "OSV",
+        "subj": "होली",
+        "obj": "कीन",
+        "iobj": null,
+        "root": "जाले",
+        "root_upos": "VERB",
+        "text": "बाजारू रंग लगवला के बहुत नुकसान बा आ महङा रंग जे कीन सकता , ऊ दू चुटकी अबीरे से काम चला लेला भा छी - मानुख में ओकर होली निकलि जाले ।"
+      },
+      {
+        "sent_id": "f2-146",
+        "pattern": "OSV",
+        "subj": "हम",
+        "obj": "बताईं",
+        "iobj": null,
+        "root": "जाईं",
+        "root_upos": "VERB",
+        "text": "एह हालत में रउरे बताईं कि हम कहाँ जाईं ।"
+      },
+      {
+        "sent_id": "f2-149",
+        "pattern": "SOVI",
+        "subj": "आजादी",
+        "obj": "अधिकार",
+        "iobj": "संविधान",
+        "root": "हवे",
+        "root_upos": "VERB",
+        "text": "बोले भा अभिव्यक्ति के आजादी सबले खास मौलिक अधिकार हवे हमहन के संविधान के ।"
+      }
+    ]
+  },
+  "iitbhu_chunked": {
+    "sentences": 7804,
+    "duplicate_sentences": 1427,
+    "tokens": 104919,
+    "hindi_cue_baseline_sents": 1080,
+    "hindi_cue_baseline_pct": 13.8,
+    "perf_trans_with_ne": 1,
+    "perf_trans_without_ne": 439,
+    "ne_any_count": 7,
+    "ne_any_with_hindi_cue": 6,
+    "ne_psp_count": 5,
+    "ne_psp_with_hindi_cue": 5,
+    "ne_psp_hits": [
+      {
+        "doc": 4,
+        "sent_in_doc": 272,
+        "start_line": 34417,
+        "pos": "PSP",
+        "chunk": "NP",
+        "hindi_cue": true,
+        "bho_cue": true,
+        "prev_tok": "”पुष्यमित्र",
+        "snippet": "पंडित बाद बदंते झूठा। भारतीय जीवन में ब्राह्मणवाद , क्षत्रियवाद जइसन कवनो चीज कबो ना रहल। समाज में आचरण के पवित्रता आ सहजता के चलते ब्राह्मण विशिष्ट रहे आ ओकर बेसी मान-जान रहे। शुरू में कवनो वर्ण जाति"
+      },
+      {
+        "doc": 4,
+        "sent_in_doc": 272,
+        "start_line": 34417,
+        "pos": "PSP",
+        "chunk": "NP",
+        "hindi_cue": true,
+        "bho_cue": true,
+        "prev_tok": "ब्राह्मण",
+        "snippet": "पंडित बाद बदंते झूठा। भारतीय जीवन में ब्राह्मणवाद , क्षत्रियवाद जइसन कवनो चीज कबो ना रहल। समाज में आचरण के पवित्रता आ सहजता के चलते ब्राह्मण विशिष्ट रहे आ ओकर बेसी मान-जान रहे। शुरू में कवनो वर्ण जाति"
+      },
+      {
+        "doc": 16,
+        "sent_in_doc": 376,
+        "start_line": 176616,
+        "pos": "PSP",
+        "chunk": "NP",
+        "hindi_cue": true,
+        "bho_cue": true,
+        "prev_tok": "साहब",
+        "snippet": "-- ना शकुन्तला , परसउंए चेफ एकाउंटेट साहेब हमरा से कहत रहले- मैनेजर साहब ने तुमको ज्वाइन तो करवा दिया मगर ऊपर से डायरेक्टर साहब का परमिशन नहीं आया ।"
+      },
+      {
+        "doc": 16,
+        "sent_in_doc": 602,
+        "start_line": 181749,
+        "pos": "PSP",
+        "chunk": "NP",
+        "hindi_cue": true,
+        "bho_cue": false,
+        "prev_tok": "डाक्टरों",
+        "snippet": "डाक्टरों ने बताया है कि इसको अपने पति और बेटी के मरने का सदमा लगा है ।"
+      },
+      {
+        "doc": 16,
+        "sent_in_doc": 771,
+        "start_line": 185613,
+        "pos": "PSP",
+        "chunk": "NP",
+        "hindi_cue": true,
+        "bho_cue": false,
+        "prev_tok": "लोगों",
+        "snippet": "ओझा लोगों ने अपने कमाने का अच्छा धंध बना लिया है ।"
+      }
+    ],
+    "ne_variants_top15": {
+      "न:NEG": 66,
+      "ने:PSP": 5,
+      "न:RP": 5,
+      "नऽ:NEG": 3,
+      "ने:RP": 2,
+      "न:VAUX": 1,
+      "न:PSP": 1
+    },
+    "ko_psp_count": 21,
+    "ko_psp_with_hindi_cue": 10,
+    "ko_psp_with_hindi_cue_pct": 47.6,
+    "ko_psp_sample": [
+      {
+        "doc": 4,
+        "sent_in_doc": 90,
+        "start_line": 29965,
+        "hindi_cue": true,
+        "bho_cue": false,
+        "prev_tok": "जाति",
+        "snippet": "नारी जाति को अब जागना होगा ।"
+      },
+      {
+        "doc": 4,
+        "sent_in_doc": 252,
+        "start_line": 33587,
+        "hindi_cue": false,
+        "bho_cue": true,
+        "prev_tok": "दुश्मनों",
+        "snippet": "जाए दीं- माने , एहिजा जे बा , ओकरा हँसी में कटारी लुकाइल बा। जिनका से हेमनी के खून वाला नाता बा , उहे हमनी के खून काढ़े प उतारू बा। इहे कम नइखे कि रउआ खून लेबे में इतना देरी कइनीं। हमार सोहाग-भाग - दि"
+      },
+      {
+        "doc": 4,
+        "sent_in_doc": 279,
+        "start_line": 35457,
+        "hindi_cue": true,
+        "bho_cue": true,
+        "prev_tok": "रटन",
+        "snippet": "खाली दिमागी बेमारी। कवनो वाद बनवला से वोट मिल सक’ता , हो सकऽता नोटो मिल जाव , बाकिर एगो सुघर जिनिगी अइसहीं चल जाई , जेकरा हाथ में लागी सोना। एही से ऋषि महर्षि लोग आगाह करत कहऽता- जब ले जान में जान बा "
+      },
+      {
+        "doc": 4,
+        "sent_in_doc": 310,
+        "start_line": 36596,
+        "hindi_cue": false,
+        "bho_cue": false,
+        "prev_tok": "संतन",
+        "snippet": "ˇ संतन को कहाँ सीकरी सों काम !"
+      },
+      {
+        "doc": 6,
+        "sent_in_doc": 68,
+        "start_line": 55506,
+        "hindi_cue": true,
+        "bho_cue": true,
+        "prev_tok": "किसी",
+        "snippet": "निदा फाजली आज के समय के विडंबना के रेघरियावत शेर कहले रहलन - ‘यहाँ किसी को कोई रास्ता नहीं देता मुझे गिरा के अगर खुद सँभल सको , तो चलो ।"
+      },
+      {
+        "doc": 8,
+        "sent_in_doc": 40,
+        "start_line": 68836,
+        "hindi_cue": false,
+        "bho_cue": true,
+        "prev_tok": "चमार-सियार",
+        "snippet": "अब हमार ऊ दिन आ गइल कि चमार-सियार को गोड़ पर गिरीं ।"
+      },
+      {
+        "doc": 11,
+        "sent_in_doc": 156,
+        "start_line": 108030,
+        "hindi_cue": false,
+        "bho_cue": false,
+        "prev_tok": "कोंहारे",
+        "snippet": "माई के कोखि कोंहारे को आँवौ हं ।"
+      },
+      {
+        "doc": 11,
+        "sent_in_doc": 298,
+        "start_line": 111428,
+        "hindi_cue": true,
+        "bho_cue": false,
+        "prev_tok": "मूछों",
+        "snippet": "’ कबो कबो त कुछ मनढींठ लइका उनकी दुवारे से दउरत कहत भागि जाँसऽ कुर्सी पर बैठे हैं , मूछों को ऐंठे हैं , सुबह व शाम ।"
+      },
+      {
+        "doc": 12,
+        "sent_in_doc": 247,
+        "start_line": 128149,
+        "hindi_cue": false,
+        "bho_cue": false,
+        "prev_tok": "बात",
+        "snippet": "मेरी बात को कौन समझेगा , जब मै कहूॅंगा कि राष्ट्भाषा बराबर हिन्दी और राष्ट्भाषा बराबर हिन्दी जोड़ उर्दू बराबर हिन्दुस्तानी ।"
+      },
+      {
+        "doc": 16,
+        "sent_in_doc": 593,
+        "start_line": 181516,
+        "hindi_cue": true,
+        "bho_cue": false,
+        "prev_tok": "मांझी",
+        "snippet": "शीतल मांझी को फेन खबर करके बुलाना होगा ।"
+      }
+    ],
+    "ka_pos": {
+      "PSP": 1032,
+      "WQ": 182,
+      "PRP": 6,
+      "RP": 1,
+      "VAUX": 1,
+      "NN": 1
+    },
+    "ke_pos": {
+      "PSP": 6690,
+      "WQ": 21,
+      "VAUX": 9,
+      "NNP": 6,
+      "RP": 3,
+      "NN": 2,
+      "SYM": 2,
+      "PRP": 1,
+      "UT": 1,
+      "RB": 1
+    },
+    "ke_psp_contexts": {
+      "NP_ke_before_NP": 4188,
+      "inside_VG_chunk": 1424,
+      "NP_ke_before_VG": 685,
+      "after_oblique_pron": 216,
+      "NP_ke_before_JJP": 85,
+      "NP_ke_other_END": 45,
+      "NP_ke_before_CCP": 15,
+      "NP_ke_other_BLK": 13,
+      "NP_ke_before_RBP": 12,
+      "NP_ke_before_NEGP": 7
+    },
+    "doc_stats": {
+      "doc_1": {
+        "sents": 523,
+        "toks": 5663,
+        "ke_psp": 332,
+        "ka_psp": 32,
+        "k_psp": 106,
+        "ben_psp": 13,
+        "ki_psp": 7
+      },
+      "doc_2": {
+        "sents": 369,
+        "toks": 5557,
+        "ke_psp": 448,
+        "ben_psp": 34,
+        "ka_psp": 16,
+        "ki_psp": 3,
+        "k_psp": 5
+      },
+      "doc_3": {
+        "sents": 165,
+        "toks": 1705,
+        "ke_psp": 137,
+        "ben_psp": 3,
+        "ki_psp": 1,
+        "ka_psp": 4
+      },
+      "doc_4": {
+        "sents": 376,
+        "toks": 5608,
+        "ke_psp": 360,
+        "ben_psp": 18,
+        "ka_psp": 27,
+        "ko_psp": 4,
+        "ki_psp": 4,
+        "ne_psp": 2
+      },
+      "doc_5": {
+        "sents": 393,
+        "toks": 5789,
+        "ke_psp": 357,
+        "ki_psp": 2,
+        "k_psp": 42,
+        "ben_psp": 29,
+        "ka_psp": 72
+      },
+      "doc_6": {
+        "sents": 355,
+        "toks": 5541,
+        "ka_psp": 148,
+        "ke_psp": 329,
+        "k_psp": 34,
+        "ben_psp": 24,
+        "ko_psp": 1
+      },
+      "doc_7": {
+        "sents": 150,
+        "toks": 1683,
+        "ke_psp": 103,
+        "ka_psp": 25,
+        "ben_psp": 7,
+        "ki_psp": 2,
+        "k_psp": 1
+      },
+      "doc_8": {
+        "sents": 429,
+        "toks": 5543,
+        "ke_psp": 409,
+        "ka_psp": 62,
+        "ko_psp": 1,
+        "ben_psp": 24,
+        "k_psp": 38,
+        "ki_psp": 3
+      },
+      "doc_9": {
+        "sents": 496,
+        "toks": 5738,
+        "ke_psp": 361,
+        "k_psp": 15,
+        "ben_psp": 28,
+        "ki_psp": 4,
+        "ka_psp": 23
+      },
+      "doc_10": {
+        "sents": 242,
+        "toks": 5677,
+        "ke_psp": 332,
+        "ben_psp": 41,
+        "ka_psp": 75,
+        "k_psp": 42
+      },
+      "doc_11": {
+        "sents": 523,
+        "toks": 5779,
+        "ke_psp": 315,
+        "ka_psp": 28,
+        "ki_psp": 50,
+        "ben_psp": 17,
+        "ko_psp": 2,
+        "k_psp": 63
+      },
+      "doc_12": {
+        "sents": 248,
+        "toks": 5461,
+        "ke_psp": 379,
+        "ka_psp": 52,
+        "k_psp": 39,
+        "ben_psp": 26,
+        "ki_psp": 5,
+        "ko_psp": 1
+      },
+      "doc_13": {
+        "sents": 473,
+        "toks": 5646,
+        "ke_psp": 356,
+        "ka_psp": 47,
+        "ben_psp": 19,
+        "ki_psp": 1,
+        "k_psp": 12
+      },
+      "doc_14": {
+        "sents": 327,
+        "toks": 5588,
+        "ke_psp": 396,
+        "ka_psp": 63,
+        "k_psp": 10,
+        "ben_psp": 17
+      },
+      "doc_15": {
+        "sents": 418,
+        "toks": 5601,
+        "ke_psp": 406,
+        "ka_psp": 77,
+        "k_psp": 7,
+        "ben_psp": 19,
+        "ki_psp": 2
+      },
+      "doc_16": {
+        "sents": 1366,
+        "toks": 16938,
+        "ke_psp": 929,
+        "ka_psp": 204,
+        "k_psp": 114,
+        "ben_psp": 33,
+        "ne_psp": 3,
+        "ki_psp": 62,
+        "ko_psp": 11
+      },
+      "doc_17": {
+        "sents": 462,
+        "toks": 5606,
+        "ke_psp": 374,
+        "ben_psp": 9,
+        "ka_psp": 29,
+        "ki_psp": 7,
+        "k_psp": 3,
+        "ko_psp": 1
+      },
+      "doc_18": {
+        "sents": 489,
+        "toks": 5796,
+        "ke_psp": 367,
+        "ben_psp": 21,
+        "ka_psp": 48,
+        "ki_psp": 1,
+        "k_psp": 12
+      }
+    },
+    "simple_chunk_orders_top15": {
+      "NP NP VGF": 703,
+      "NP VGF": 641,
+      "NP NP NP VGF": 218,
+      "NP VGF NP": 91,
+      "BLK NP VGF": 71,
+      "BLK NP NP VGF": 47,
+      "NP NP VGF NP": 42,
+      "NP VGNF NP VGF": 38,
+      "NP NP VGNF VGF": 36,
+      "NP VGNF VGF": 33,
+      "NP NP VGNF NP VGF": 22,
+      "NP NP NP NP VGF": 20,
+      "BLK NP VGF NP": 19,
+      "NP VGF NP NP": 17,
+      "VGF": 16
+    },
+    "postverbal_np_samples": [
+      {
+        "doc": 1,
+        "line": 575,
+        "sig": "NP VGF NP",
+        "text": "रेवन्त कहताड़ें- ‘सुकन्या !"
+      },
+      {
+        "doc": 1,
+        "line": 1035,
+        "sig": "NP VGF NP",
+        "text": "हमके माफ क द राधा… ।"
+      },
+      {
+        "doc": 1,
+        "line": 2286,
+        "sig": "NP VGF NP",
+        "text": "एगो मेहरारू रहते ई दूसर अनरथ ?"
+      },
+      {
+        "doc": 1,
+        "line": 2374,
+        "sig": "NP VGF NP",
+        "text": "के करी बिआह ?"
+      },
+      {
+        "doc": 1,
+        "line": 3999,
+        "sig": "VGF NP",
+        "text": "कहेले - मोह कइसन बेटी !"
+      },
+      {
+        "doc": 1,
+        "line": 4886,
+        "sig": "NP VGF NP",
+        "text": "राधा… ऊ गीतिया सुना दऽ राधा ।"
+      },
+      {
+        "doc": 1,
+        "line": 5189,
+        "sig": "NP NP VGF NP",
+        "text": "फेनु कुछ खियाल पारि के चकचिहा गइलन ‘तूँ… ।"
+      },
+      {
+        "doc": 1,
+        "line": 6450,
+        "sig": "NP VGF NP",
+        "text": "भाई मदन के समुझवलस ‘भइया !"
+      },
+      {
+        "doc": 1,
+        "line": 6699,
+        "sig": "NP VGF NP",
+        "text": "झरिया छोड़ दऽ अब ।"
+      },
+      {
+        "doc": 1,
+        "line": 7343,
+        "sig": "NP VGF NP",
+        "text": "हम ना जाइब राधा… ।"
+      },
+      {
+        "doc": 1,
+        "line": 7425,
+        "sig": "NP VGF NP",
+        "text": "आँखि खोलऽ राधा !"
+      },
+      {
+        "doc": 1,
+        "line": 12013,
+        "sig": "VGF NP NEGP",
+        "text": "जगउला काहे नाहीं ।"
+      }
+    ]
+  },
+  "bhltr_train": {
+    "train_sentences": 28999,
+    "train_tokens": 210745,
+    "hindi_cue_baseline_sents": 745,
+    "hindi_cue_baseline_pct": 2.6,
+    "perf_trans_with_ne": 7,
+    "perf_trans_without_ne": 960,
+    "ne_sentences": 37,
+    "ne_with_hindi_cue": 9,
+    "ne_with_hindi_cue_pct": 24.3,
+    "ko_sentences": 103,
+    "ko_with_hindi_cue": 6,
+    "ko_with_hindi_cue_pct": 5.8,
+    "ka_sents_with_en_what": 882,
+    "ne_samples": [
+      {
+        "line": 3360,
+        "hindi_cue": false,
+        "en": "Tatsuhei asked you to give your body for one night to his brother.",
+        "bho": "तात सुहेइ ने तुहसे एक रात खातिन आपन सरीर।"
+      },
+      {
+        "line": 4221,
+        "hindi_cue": false,
+        "en": "Sister, people from the groom ` s side have hidden the groom ` s shoes in a red-yellow sweets box.",
+        "bho": "जीजी लड़के वालो ने जीजा क जुता एगो लाल पिला मिठाई की डिब्बा में छिवा दिहले हवसअ"
+      },
+      {
+        "line": 4569,
+        "hindi_cue": false,
+        "en": "Don't break your fast.",
+        "bho": "आप्न उपवास तोडीह ने ।"
+      },
+      {
+        "line": 4795,
+        "hindi_cue": false,
+        "en": "In the end Joe took on the job and went out with his wife.",
+        "bho": "आखिर में जोए ने नौकरी पकड़ी और अपनी पत्नी के साथे बाहर चल गईलअ।"
+      },
+      {
+        "line": 5646,
+        "hindi_cue": false,
+        "en": "At last Deepchand was put on a stand in the court.",
+        "bho": "आखिर में कोर्ट में दीपचंद ने एगो आपन नियत जगह लिहले।"
+      },
+      {
+        "line": 5930,
+        "hindi_cue": true,
+        "en": "Gunja! It was not about only me , it was about elder brother ` s happiness , it was about the house whom Bhauji had decorated with love , it was about the baby.",
+        "bho": "गुंजा बात खाली हमहम क ना रही गईल रहे . भईया की खुशी क बात रहे जेके भउजी ने एतना जतन से सबरले सजवले रहली; बात हमरा मुन्ना के रहे ।"
+      },
+      {
+        "line": 6075,
+        "hindi_cue": false,
+        "en": "It means more protection for you. Jacob.",
+        "bho": "याकूब ने अपने पछ करय खातिन सहमत सउदा के संघ?"
+      },
+      {
+        "line": 6194,
+        "hindi_cue": false,
+        "en": "You see, it was your ears that saved you.",
+        "bho": "तु तुहार कान ने तुहके बचवलँ"
+      },
+      {
+        "line": 6346,
+        "hindi_cue": false,
+        "en": "Oh, yes. The Sunday sweater your mother said.",
+        "bho": "रविवार स्वेटर, वैंग्टा ने कहल"
+      },
+      {
+        "line": 6635,
+        "hindi_cue": false,
+        "en": "'You have already rewarded me,' said the nightingale.",
+        "bho": "आप हमें पहिले से पुरस्कृत कइ चुकल हवा, बुलबुल ने कहलय"
+      },
+      {
+        "line": 6720,
+        "hindi_cue": false,
+        "en": "Success has turned his head.",
+        "bho": "सफलता ने आपन सिर घुमा ले ले ह ।"
+      },
+      {
+        "line": 7011,
+        "hindi_cue": false,
+        "en": "It's not you, but the god of the mountain that killed him.",
+        "bho": "अपने नाही पहाड़ के देवता ने मारलँ"
+      }
+    ],
+    "ko_samples": [
+      {
+        "line": 449,
+        "hindi_cue": false,
+        "en": "As much as I'd love to kill you, I'm glad she's warm.",
+        "bho": "बेटी को मारय खातिन चाहब के रूप में आप हमें हव की उ गरम हव"
+      },
+      {
+        "line": 1014,
+        "hindi_cue": false,
+        "en": "Monster, by thee my child’s devoured !",
+        "bho": "राक्षस,मेरे बच्चे को बर्बाद करेवाला।"
+      },
+      {
+        "line": 1138,
+        "hindi_cue": false,
+        "en": "Sit down. if you don't mind, I would like to hear that question again, Pelle.",
+        "bho": "सायद पेले दया करके अपने प्रस्न को दोहराए।"
+      },
+      {
+        "line": 1205,
+        "hindi_cue": false,
+        "en": "A girl that you do not have to kill, you can sell it.",
+        "bho": "लड़की को मारे क जरूरत ना हव, हम येके बेच सकत हईं।"
+      },
+      {
+        "line": 1461,
+        "hindi_cue": false,
+        "en": "Jasper? - They'll give us the numbers.",
+        "bho": "नवजात मौजूद होई को उ भी ना जानत हव"
+      },
+      {
+        "line": 3148,
+        "hindi_cue": false,
+        "en": "This is something you do not be said in secret.",
+        "bho": "छुसरो को कुछ नाही कह के हव।"
+      },
+      {
+        "line": 3293,
+        "hindi_cue": false,
+        "en": "I can make a cow obey me just by throwing stones at her.",
+        "bho": "हम एक पत्थर से एक गाय को एक सौ कदमों मार सकत हईं।"
+      },
+      {
+        "line": 3299,
+        "hindi_cue": false,
+        "en": "Go blather to someone else about the joys of becoming a newborn.",
+        "bho": "नवजात शिशु को एकमत आनन्दित हो जाई की तू"
+      }
+    ]
+  }
+}

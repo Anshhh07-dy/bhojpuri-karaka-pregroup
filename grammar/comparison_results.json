@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "HI-01",
+    "lang": "hi",
+    "cat": "erg2_ref",
+    "expected_valid": true,
+    "sentence": "राम ने कल किताब देखा",
+    "note": "Hindi ERG2 reference",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-02",
+    "lang": "hi",
+    "cat": "erg2_scr",
+    "expected_valid": true,
+    "sentence": "किताब कल राम ने देखा",
+    "note": "Hindi ERG2 scrambled",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(किताब <-> राम ने)"
+        ]
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-03",
+    "lang": "hi",
+    "cat": "erg2_rev",
+    "expected_valid": true,
+    "sentence": "किताब ने कल राम देखा",
+    "note": "Hindi ERG2 role-reversed",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "किताब ने",
+          "o": "राम"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-04",
+    "lang": "hi",
+    "cat": "dat_ref",
+    "expected_valid": true,
+    "sentence": "राम ने सीता को किताब दी",
+    "note": "Hindi DAT reference",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "p": "सीता को",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-05",
+    "lang": "hi",
+    "cat": "dat_v3",
+    "expected_valid": true,
+    "sentence": "किताब सीता को राम ने दी",
+    "note": "Hindi DAT V3 scramble (preprint Fig 1)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "p": "सीता को",
+          "o": "किताब"
+        },
+        "moves": [
+          "LL(सीता को <-> राम ने)",
+          "RR(किताब <-> राम ने)",
+          "LL(किताब <-> सीता को)"
+        ]
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:को",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:को",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:को",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:को",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-06",
+    "lang": "hi",
+    "cat": "dat_rev",
+    "expected_valid": true,
+    "sentence": "सीता ने राम को किताब दी",
+    "note": "Hindi DAT role-reversed",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "सीता ने",
+          "p": "राम को",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "HI-07",
+    "lang": "hi",
+    "cat": "ungram_detach",
+    "expected_valid": false,
+    "sentence": "ने राम किताब देखा",
+    "note": "Detached marker must fail",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "BHO-01",
+    "lang": "bho",
+    "cat": "bare_obj",
+    "expected_valid": true,
+    "sentence": "राम किताब पढ़लस",
+    "note": "Past trans, no ne, bare inanimate obj",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=पढ़लस(o^r · n^r · s) args=[(('राम',), 'NONE', '3nh'), (('किताब',), 'NONE', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-02",
+    "lang": "bho",
+    "cat": "bare_obj_scr",
+    "expected_valid": true,
+    "sentence": "किताब राम पढ़लस",
+    "note": "Scrambled OSV bare obj",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=पढ़लस(o^r · n^r · s) args=[(('किताब',), 'NONE', '3nh'), (('राम',), 'NONE', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "किताब",
+          "o": "राम"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "किताब",
+          "o": "राम"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(किताब <-> राम)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(किताब <-> राम)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-03",
+    "lang": "bho",
+    "cat": "bare_anim_ambig",
+    "expected_valid": true,
+    "sentence": "मोहन सोहन देखलस",
+    "note": "Two unmarked animates (tests ambiguity!)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=देखलस(o^r · n^r · s) args=[(('मोहन',), 'NONE', '3nh'), (('सोहन',), 'NONE', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-04",
+    "lang": "bho",
+    "cat": "dom_ke",
+    "expected_valid": true,
+    "sentence": "मोहन सोहन के देखलस",
+    "note": "DOM ke, no ne",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "split_or_dangling_genitive:सोहन_के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-05",
+    "lang": "bho",
+    "cat": "dom_ke_scr",
+    "expected_valid": true,
+    "sentence": "सोहन के मोहन देखलस",
+    "note": "Scrambled OSV DOM ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_1",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": [
+          "RR(सोहन के <-> मोहन)"
+        ]
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": [
+          "RR(सोहन के <-> मोहन)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": [
+          "RR(सोहन के <-> मोहन)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "o": "सोहन के"
+        },
+        "moves": [
+          "RR(सोहन के <-> मोहन)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-06",
+    "lang": "bho",
+    "cat": "dom_ke_rev",
+    "expected_valid": true,
+    "sentence": "सोहन मोहन के देखलस",
+    "note": "Role-reversed DOM ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "split_or_dangling_genitive:मोहन_के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सोहन",
+          "o": "मोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सोहन",
+          "o": "मोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सोहन",
+          "o": "मोहन के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सोहन",
+          "o": "मोहन के"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-07",
+    "lang": "bho",
+    "cat": "ditrans_ke",
+    "expected_valid": true,
+    "sentence": "राम सीता के किताब देलस",
+    "note": "Ditransitive ke (no ne/ko)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_2",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-08",
+    "lang": "bho",
+    "cat": "ditrans_ke_v3",
+    "expected_valid": true,
+    "sentence": "किताब सीता के राम देलस",
+    "note": "Scrambled OISV ditransitive ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_2",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "किताब",
+          "p": "सीता के",
+          "o": "राम"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "किताब",
+          "p": "सीता के",
+          "o": "राम"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": [
+          "LL(सीता के <-> राम)",
+          "RR(किताब <-> राम)",
+          "LL(किताब <-> सीता के)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम",
+          "p": "सीता के",
+          "o": "किताब"
+        },
+        "moves": [
+          "LL(सीता के <-> राम)",
+          "RR(किताब <-> राम)",
+          "LL(किताब <-> सीता के)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-09",
+    "lang": "bho",
+    "cat": "ditrans_ke_rev",
+    "expected_valid": true,
+    "sentence": "सीता राम के किताब देलस",
+    "note": "Role-reversed ditransitive ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_2",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सीता",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सीता",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सीता",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सीता",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-10",
+    "lang": "bho",
+    "cat": "ke_poss",
+    "expected_valid": true,
+    "sentence": "राम के भाई किताब देलस",
+    "note": "Possessive ke (note: missing recip -> fails ditrans!)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_2",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-11",
+    "lang": "bho",
+    "cat": "dual_ke_corp",
+    "expected_valid": true,
+    "sentence": "कुशल के बाबूजी सरिता के डंटनी",
+    "note": "Real IIT-BHU doc4:L29275: ke(GEN) + ke(DOM)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "split_or_dangling_genitive:सरिता_के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_3",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-12",
+    "lang": "bho",
+    "cat": "dual_ke_scr",
+    "expected_valid": true,
+    "sentence": "सरिता के कुशल के बाबूजी डंटनी",
+    "note": "Scrambled dual-ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_3",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": [
+          "RR(सरिता के <-> कुशल के बाबूजी)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": [
+          "RR(सरिता के <-> कुशल के बाबूजी)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "कुशल के बाबूजी",
+          "o_dom": "सरिता के"
+        },
+        "moves": [
+          "RR(सरिता के <-> कुशल के बाबूजी)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-13",
+    "lang": "bho",
+    "cat": "dual_ke_ditrans",
+    "expected_valid": true,
+    "sentence": "राम के भाई सोहन के किताब देलस",
+    "note": "Dual ke: GEN + DAT in ditransitive",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_2",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_4",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 4,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "सोहन के किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "सोहन के किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "भाई",
+          "p": "राम के",
+          "o": "सोहन के किताब"
+        },
+        "moves": [
+          "RR(राम के <-> भाई)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-14",
+    "lang": "bho",
+    "cat": "dual_ke_ditrans_scr",
+    "expected_valid": true,
+    "sentence": "सोहन के राम के भाई किताब देलस",
+    "note": "Scrambled dual-ke ditransitive",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_3_args_got_4",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 4,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम के भाई",
+          "p": "सोहन के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(सोहन के <-> राम के भाई)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम के भाई",
+          "p": "सोहन के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(सोहन के <-> राम के भाई)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "राम के भाई",
+          "p": "सोहन के",
+          "o": "किताब"
+        },
+        "moves": [
+          "RR(सोहन के <-> राम के भाई)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-15",
+    "lang": "bho",
+    "cat": "ben_khatir",
+    "expected_valid": true,
+    "sentence": "सुकन्या बच्चा खातिर दूध लेलस",
+    "note": "Benefactive खातिर",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_3",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-16",
+    "lang": "bho",
+    "cat": "ben_khatir_scr",
+    "expected_valid": true,
+    "sentence": "बच्चा खातिर सुकन्या दूध लेलस",
+    "note": "Scrambled benefactive खातिर",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_3",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": [
+          "RR(बच्चा खातिर <-> सुकन्या)"
+        ]
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 2,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": [
+          "RR(बच्चा खातिर <-> सुकन्या)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": [
+          "RR(बच्चा खातिर <-> सुकन्या)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "सुकन्या",
+          "ben": "बच्चा खातिर",
+          "o": "दूध"
+        },
+        "moves": [
+          "RR(बच्चा खातिर <-> सुकन्या)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-17",
+    "lang": "bho",
+    "cat": "com_se",
+    "expected_valid": true,
+    "sentence": "मोहन सरिता से बात_कइलस",
+    "note": "Comitative से",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=बात_कइलस(o^r · n^r · s) args=[(('मोहन',), 'NONE', '3nh'), (('सरिता', 'से'), 'COM', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "com": "सरिता से"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "com": "सरिता से"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "com": "सरिता से"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "com": "सरिता से"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-18",
+    "lang": "bho",
+    "cat": "exp_ke",
+    "expected_valid": true,
+    "sentence": "हमरा के भूख लागल_बा",
+    "note": "Experiencer ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_1",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=लागल_बा(n_nom^r · exp^r · s) args=[(('हमरा', 'के'), 'DAT', '1sg'), (('भूख',), 'NONE', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-19",
+    "lang": "bho",
+    "cat": "exp_ke_scr",
+    "expected_valid": true,
+    "sentence": "भूख हमरा के लागल_बा",
+    "note": "Scrambled experiencer ke",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "split_or_dangling_genitive:हमरा_के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=लागल_बा(n_nom^r · exp^r · s) args=[(('भूख',), 'NONE', '3nh'), (('हमरा', 'के'), 'DAT', '1sg')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": [
+          "RR(भूख <-> हमरा के)"
+        ]
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": [
+          "RR(भूख <-> हमरा के)"
+        ]
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "exp": "हमरा के",
+          "n_nom": "भूख"
+        },
+        "moves": [
+          "RR(भूख <-> हमरा के)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-20",
+    "lang": "bho",
+    "cat": "agr_1sg",
+    "expected_valid": true,
+    "sentence": "हम रउआ के देखनी",
+    "note": "1sg verb agreement match",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:देखनी",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_1sg": "हम",
+          "o_dom": "रउआ के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_1sg": "हम",
+          "o_dom": "रउआ के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_1sg": "हम",
+          "o_dom": "रउआ के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_1sg": "हम",
+          "o_dom": "रउआ के"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-21",
+    "lang": "bho",
+    "cat": "agr_2hon",
+    "expected_valid": true,
+    "sentence": "रउआ हमरा के देखनीं",
+    "note": "2hon verb agreement match",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:देखनीं",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_2hon": "रउआ",
+          "o_dom": "हमरा के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_2hon": "रउआ",
+          "o_dom": "हमरा के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_2hon": "रउआ",
+          "o_dom": "हमरा के"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_2hon": "रउआ",
+          "o_dom": "हमरा के"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-22",
+    "lang": "bho",
+    "cat": "agr_mismatch",
+    "expected_valid": false,
+    "sentence": "हम रउआ के देखलस",
+    "note": "Agreement mismatch (1sg subj + 3nh verb) must fail",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "split_or_dangling_genitive:रउआ_के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=देखलस(o^r · n_3nh^r · s) args=[(('हम',), 'NONE', '1sg'), (('रउआ', 'के'), 'DAT', '2hon')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "marker_reduction_failed:रउआ+के(ke:CP)",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "marker_reduction_failed:रउआ+के(ke:CP)",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "marker_reduction_failed:रउआ+के(ke:CP)",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "BHO-23",
+    "lang": "bho",
+    "cat": "split_gen_reparse",
+    "expected_valid": false,
+    "sentence": "पान के बाप बीड़ा थम्हवलन",
+    "note": "Intended split-genitive; tests syntactic '[paan's father]' re-parse!",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "no_valid_role_binding:verb=थम्हवलन(o^r · n^r · s) args=[(('पान', 'के', 'बाप'), 'NONE', '3h'), (('बीड़ा',), 'NONE', '3nh')]",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "arity_mismatch:verb_expects_2_args_got_3",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "पान के बाप",
+          "o": "बीड़ा"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_anim": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "पान के बाप",
+          "o": "बीड़ा"
+        },
+        "moves": []
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "पान के बाप",
+          "o": "बीड़ा"
+        },
+        "moves": []
+      }
+    }
+  },
+  {
+    "id": "BHO-23b",
+    "lang": "bho",
+    "cat": "detached_ke",
+    "expected_valid": false,
+    "sentence": "के बाप पान बीड़ा थम्हवलन",
+    "note": "Detached leading 'के' marker must fail",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "dangling_postposition:के",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "BHO-24",
+    "lang": "bho",
+    "cat": "postverbal_obj",
+    "expected_valid": true,
+    "sentence": "बाप थम्हवलन पान के बीड़ा",
+    "note": "Postverbal object (requires extraposition)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['पान के बीड़ा']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['पान के', 'बीड़ा']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "marker_reduction_failed:पान+के(ke:CP)",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "marker_reduction_failed:पान+के(ke:CP)",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3h": "बाप",
+          "o": "पान के बीड़ा"
+        },
+        "moves": [
+          "EXTRAPOSE_LEFT(पान के बीड़ा)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-25",
+    "lang": "bho",
+    "cat": "postverbal_se",
+    "expected_valid": true,
+    "sentence": "मोहन बात_कइलस सरिता से",
+    "note": "Postverbal oblique से (requires extraposition)",
+    "models": {
+      "hindi_karaka": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['सरिता से']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['सरिता से']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['सरिता से']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "postverbal_argument_disallowed:['सरिता से']",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n_3nh": "मोहन",
+          "com": "सरिता से"
+        },
+        "moves": [
+          "EXTRAPOSE_LEFT(सरिता से)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "BHO-26",
+    "lang": "bho",
+    "cat": "hindi_ne_probe",
+    "expected_valid": false,
+    "sentence": "राम ने किताब पढ़लस",
+    "note": "Hindi 'ne' probe on Bhojpuri verb",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  },
+  {
+    "id": "BHO-27",
+    "lang": "bho",
+    "cat": "hindi_ne_ko_probe",
+    "expected_valid": false,
+    "sentence": "राम ने सीता को किताब देलस",
+    "note": "Hindi 'ne/ko' probe on Bhojpuri verb",
+    "models": {
+      "hindi_karaka": {
+        "derivable": true,
+        "n_readings": 1,
+        "failure_reason": null,
+        "sample_roles": {
+          "n": "राम ने",
+          "p": "सीता को",
+          "o": "किताब"
+        },
+        "moves": []
+      },
+      "bho_mono_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_anim": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      },
+      "bho_poly_ke_ext": {
+        "derivable": false,
+        "n_readings": 0,
+        "failure_reason": "unlicensed_or_oov_token:ने",
+        "sample_roles": null,
+        "moves": null
+      }
+    }
+  }
+]
