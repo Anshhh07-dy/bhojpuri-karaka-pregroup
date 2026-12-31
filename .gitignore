@@ -17,6 +17,12 @@ data/v2_blinded/*_raw*.csv
 data/v2_blinded/annotator_metadata_filled*.csv
 data/v2_blinded/pilot_iaa_results/
 data/v2_blinded/iaa_results/
+data/v3_pilot_blinded/pilot_v3_*.csv
+data/v3_pilot_blinded/*_PRIVATE.csv
+data/v3_pilot_blinded/*_completed*.csv
+data/v3_pilot_blinded/*_raw*.csv
+data/v3_pilot_blinded/annotator_metadata_v3_filled*.csv
+data/v3_pilot_blinded/iaa_results/
 
 # Large CC BY-NC-SA 4.0 derived sentence extracts (regenerate locally via evidence_v3/extract_evidence.py)
 evidence_v3/evidence_iitbhu.csv

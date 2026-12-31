@@ -1,0 +1,26 @@
+{
+  "n_pass1_items": 44,
+  "n_pass2_pairs": 12,
+  "n_annotators_generated": 2,
+  "id_scheme": "SHA-256 non-sequential hex (S-xxxxxx / Q-xxxxxx)",
+  "seed": 20261231,
+  "source_type_counts": {
+    "constructed_probe": 15,
+    "ud_bhtb_corpus": 7,
+    "iitbhu_corpus": 22
+  },
+  "license_counts_pass1": {
+    "CC BY-NC-SA 4.0": 37,
+    "CC BY-SA 4.0": 7
+  },
+  "leak_checks_passed": [
+    "pilot_v3_annotator_1.csv",
+    "pilot_v3_pass2_annotator_1.csv",
+    "pilot_v3_annotator_2.csv",
+    "pilot_v3_pass2_annotator_2.csv"
+  ],
+  "private_keys_gitignored": [
+    "pilot_v3_key_PRIVATE.csv",
+    "pilot_v3_pass2_key_PRIVATE.csv"
+  ]
+}

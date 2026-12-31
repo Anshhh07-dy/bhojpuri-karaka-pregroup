@@ -15,6 +15,7 @@ License note: Derived from IIT-BHU Project Varanasi data (CC BY-NC-SA 4.0).
 from __future__ import annotations
 
 import csv
+import os
 import random
 import re
 import sys
@@ -24,8 +25,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit_corpus_artifacts as aca
 
-OUT_DIR = Path("/home/antigravity/bhojpuri-karaka-pregroup/data")
-IIT_PATH = Path("/home/antigravity/bhojpuri_public_data/iitbhu_bhojpuri/bhojpuri-chunked-ver-1.3.txt")
+ROOT = Path(__file__).resolve().parent.parent
+DATA_ROOT = Path(os.environ.get("BHO_DATA_ROOT", ROOT.parent / "bhojpuri_public_data"))
+OUT_DIR = ROOT / "data"
+IIT_PATH = DATA_ROOT / "iitbhu_bhojpuri" / "bhojpuri-chunked-ver-1.3.txt"
 
 ATTRIBUTION = (
     "Project Varanasi, NLPRL, IIT (BHU), Varanasi "

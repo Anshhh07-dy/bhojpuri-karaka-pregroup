@@ -1,0 +1,5 @@
+# Core research pipeline (audits, evidence extraction, annotation generation, IAA,
+# grammar_v2 verification, remediation tests) requires ONLY Python >= 3.12 stdlib.
+# No third-party PyPI packages are required for core reproducibility.
+#
+# Optional QNLP / pretrained encoder dependencies are documented in requirements-qnlp.txt.

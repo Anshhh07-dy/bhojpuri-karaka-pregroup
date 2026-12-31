@@ -16,13 +16,15 @@ Zero external dependencies (Python 3.12 stdlib only).
 from __future__ import annotations
 
 import json
+import os
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-DATA_ROOT = Path("/home/antigravity/bhojpuri_public_data")
-OUT_JSON = Path("/home/antigravity/bhojpuri-karaka-pregroup/data/corpus_artifact_audit.json")
-OUT_MD = Path("/home/antigravity/bhojpuri-karaka-pregroup/data/corpus_artifact_audit.md")
+ROOT = Path(__file__).resolve().parent.parent
+DATA_ROOT = Path(os.environ.get("BHO_DATA_ROOT", ROOT.parent / "bhojpuri_public_data"))
+OUT_JSON = ROOT / "data" / "corpus_artifact_audit.json"
+OUT_MD = ROOT / "data" / "corpus_artifact_audit.md"
 
 # Diagnostic Hindi-only function words / auxiliaries / inflections (excluding ambiguous 'का'/'के'/'से'/'में'/'पर')
 HINDI_DIAG = {

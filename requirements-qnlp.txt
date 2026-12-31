@@ -1,0 +1,10 @@
+# Optional QNLP & pretrained-encoder dependencies (NOT needed for core stdlib pipeline).
+# Exact versions verified in CPU-only audit venv (Python 3.12.16, Dec 2026):
+# Note: torch was installed with +cpu wheel index (torch==2.16.0+cpu).
+lambeq==0.5.0
+torch==2.16.0
+transformers==5.27.1
+numpy==2.6.0
+scipy==1.18.1
+pandas==3.1.2
+scikit-learn==1.10.0
