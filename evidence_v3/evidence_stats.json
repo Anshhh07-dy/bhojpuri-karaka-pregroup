@@ -1,0 +1,572 @@
+{
+  "duplicate_audit": {
+    "bhtb_total_sents": 357,
+    "bhtb_unique_sents": 267,
+    "bhtb_dup_groups": 89,
+    "iitbhu_total_sents": 7804,
+    "iitbhu_unique_sents": 6332,
+    "iitbhu_dup_groups": 988,
+    "bhltr_total_sents": 29749,
+    "bhltr_unique_sents": 28606,
+    "bhltr_dup_groups": 594,
+    "cross_corpus_overlap_count": 13,
+    "cross_corpus_pair_counts": {
+      "IITBHU+BHLTR": 13
+    }
+  },
+  "corpora": {
+    "UD_Bhojpuri-BHTB": {
+      "n_unique_extracted": 267,
+      "hindi_cue_flagged": 28,
+      "hindi_cue_pct": 10.49,
+      "postposition_sentence_counts": {
+        "के": 186,
+        "में": 94,
+        "से": 76,
+        "का": 47,
+        "पर": 37,
+        "ले": 11,
+        "खातिर": 9,
+        "क": 9,
+        "प": 8,
+        "ओर": 3,
+        "तक": 3,
+        "लगे": 2,
+        "ला": 2,
+        "ने": 1,
+        "तकले": 1,
+        "की": 1,
+        "सोझा": 1,
+        "आगे": 1
+      },
+      "candidate_ke_function_counts": {
+        "adnominal_gen_or_rel": 158,
+        "conjunctive_participle_cp": 37,
+        "fused_ke_orthography": 22,
+        "infinitival_modal_or_purpose": 15,
+        "ke_marked_nsubj_audit": 15,
+        "dative_experiencer_subj_or_modal": 12,
+        "dom_or_obj_candidate": 5,
+        "ditrans_or_recipient": 4,
+        "unclassified_ambiguous": 3,
+        "relational_pp_complement": 2
+      },
+      "plural_ke_order_counts": {
+        "PL_before_ke": 11
+      },
+      "top_word_orders": {
+        "SV": 67,
+        "V": 33,
+        "V_final_or_SOV_cand": 29,
+        "SOV": 21,
+        "OV": 18,
+        "VS": 9,
+        "SSV": 9,
+        "postverbal(1_toks)": 8,
+        "SVS": 6,
+        "postverbal(2_toks)": 5,
+        "VSS": 4,
+        "SVO": 3
+      },
+      "confidence_counts": {
+        "med_heuristic": 129,
+        "na_no_ke": 73,
+        "med_multifunctional": 62,
+        "low_ambiguous": 3
+      },
+      "top_fused_ke_tokens": {
+        "हमनीके": 3,
+        "मुल्के": 2,
+        "लेके": 2,
+        "करके": 2,
+        "जाके": 2,
+        "करेके": 2,
+        "उठाके": 2,
+        "देके": 1,
+        "मालिके": 1,
+        "जेके": 1,
+        "कहिके": 1,
+        "पढ़िके": 1,
+        "ओकराके": 1,
+        "उहाँके": 1,
+        "खोलेके": 1
+      }
+    },
+    "IIT-BHU_v1.3": {
+      "n_unique_extracted": 5588,
+      "hindi_cue_flagged": 957,
+      "hindi_cue_pct": 17.13,
+      "postposition_sentence_counts": {
+        "के": 3402,
+        "में": 1723,
+        "से": 1237,
+        "का": 911,
+        "पर": 622,
+        "क": 483,
+        "खातिर": 308,
+        "ले": 194,
+        "ओर": 97,
+        "की": 86,
+        "तक": 82,
+        "प": 64,
+        "आगे": 58,
+        "सोझा": 48,
+        "लगे": 44,
+        "बदे": 20,
+        "को": 19,
+        "पै": 17,
+        "ला": 17,
+        "तकले": 11,
+        "ने": 6,
+        "सोंझा": 1
+      },
+      "candidate_ke_function_counts": {
+        "adnominal_gen_or_rel": 2467,
+        "conjunctive_participle_cp": 1038,
+        "dom_or_obj_candidate": 541,
+        "fused_ke_orthography": 311,
+        "infinitival_modal_or_purpose": 203,
+        "relational_pp_complement": 169,
+        "unclassified_ambiguous": 72,
+        "ditrans_or_recipient_or_gen_ambig": 69,
+        "dative_experiencer_subj_or_modal": 45,
+        "copular_pred_or_origin": 41,
+        "dative_possessive": 1
+      },
+      "plural_ke_order_counts": {
+        "PL_before_ke": 165,
+        "ke_before_PL": 67
+      },
+      "top_word_orders": {
+        "V_final_or_SOV_cand": 4789,
+        "postverbal(1_toks)": 259,
+        "verbless_or_unclear": 176,
+        "postverbal(2_toks)": 136,
+        "postverbal(3_toks)": 92,
+        "postverbal(4_toks)": 53,
+        "postverbal(5_toks)": 22,
+        "postverbal(8_toks)": 15,
+        "postverbal(6_toks)": 15,
+        "postverbal(7_toks)": 9,
+        "postverbal(10_toks)": 7,
+        "postverbal(11_toks)": 5
+      },
+      "confidence_counts": {
+        "med_heuristic": 2429,
+        "na_no_ke": 2002,
+        "med_multifunctional": 1019,
+        "low_ambiguous": 138
+      },
+      "top_fused_ke_tokens": {
+        "लेके": 78,
+        "होके": 34,
+        "हमके": 31,
+        "आके": 31,
+        "जाके": 24,
+        "सबके": 21,
+        "उनके": 20,
+        "ओनके": 16,
+        "तोहके": 14,
+        "लउके": 12,
+        "करेके": 12,
+        "करके": 11,
+        "कइके": 9,
+        "देके": 8,
+        "मिलाके": 7
+      }
+    },
+    "BHLTR_parallel": {
+      "n_unique_extracted": 17688,
+      "hindi_cue_flagged": 2202,
+      "hindi_cue_pct": 12.45,
+      "postposition_sentence_counts": {
+        "के": 5928,
+        "का": 3741,
+        "में": 3049,
+        "से": 2920,
+        "क": 2736,
+        "की": 1082,
+        "पर": 794,
+        "खातिर": 741,
+        "ले": 508,
+        "लगे": 292,
+        "तक": 205,
+        "को": 106,
+        "आगे": 68,
+        "ला": 59,
+        "बदे": 54,
+        "ओर": 50,
+        "ने": 40,
+        "प": 27
+      },
+      "candidate_ke_function_counts": {
+        "adnominal_gen_or_rel": 5133,
+        "fused_ke_orthography": 3774,
+        "ka_interrogative_what_note": 965,
+        "relational_pp_complement": 627,
+        "infinitival_modal_or_purpose": 267,
+        "conjunctive_participle_cp": 157,
+        "unclassified_ambiguous": 117,
+        "copular_pred_or_origin": 32,
+        "dative_experiencer_subj_or_modal": 32,
+        "dative_possessive": 1,
+        "dative_experiencer_or_poss": 1
+      },
+      "plural_ke_order_counts": {
+        "PL_before_ke": 182,
+        "ke_before_PL": 34
+      },
+      "top_word_orders": {
+        "unparsed_parallel": 17688
+      },
+      "confidence_counts": {
+        "med_heuristic": 8147,
+        "na_no_ke": 8069,
+        "med_multifunctional": 1354,
+        "low_ambiguous": 118
+      },
+      "top_fused_ke_tokens": {
+        "हमके": 1851,
+        "तोहके": 691,
+        "उनके": 209,
+        "तुहके": 177,
+        "आपके": 109,
+        "करेके": 71,
+        "ओनके": 63,
+        "लइके": 61,
+        "जायेके": 56,
+        "जेके": 47,
+        "कइके": 46,
+        "यहके": 46,
+        "लेके": 46,
+        "तोके": 44,
+        "सबके": 41
+      }
+    }
+  },
+  "attested_examples_by_ke_function": {
+    "dative_experiencer_subj_or_modal": [
+      {
+        "id": "EV-BHTB-0006",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-6",
+        "license": "CC BY-SA 4.0",
+        "sentence": "ओकरा में लागल लोग के उत्साह बढ़ावल जाव ।"
+      },
+      {
+        "id": "EV-IIT-0788",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=3 lines=27003-27016",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "लोग के नीमन ना लागल ।"
+      },
+      {
+        "id": "EV-IIT-0976",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=4 lines=31875-31899",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "ओही हवा के असर पड़ल जे रउआ के लकवा मरलस ।"
+      },
+      {
+        "id": "EV-IIT-1145",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=5 lines=41779-41795",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "ए घरी हमरा के एतने सेवा चाहति बा ।"
+      }
+    ],
+    "adnominal_gen_or_rel": [
+      {
+        "id": "EV-BHTB-0009",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-9",
+        "license": "CC BY-SA 4.0",
+        "sentence": "बस रउऱा आशीर्वाद के जरुरत बा ।"
+      },
+      {
+        "id": "EV-BHTB-0037",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-37",
+        "license": "CC BY-SA 4.0",
+        "sentence": "भोजपुरी सिनेमो के एह साल प्रमुखता दिहल जाई ।"
+      },
+      {
+        "id": "EV-BHTB-0054",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-54",
+        "license": "CC BY-SA 4.0",
+        "sentence": "बाकिर प्रियंका के बिआह त एके बेर होखी ।"
+      },
+      {
+        "id": "EV-BHTB-0055",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-55",
+        "license": "CC BY-SA 4.0",
+        "sentence": "उनुकर बिआह एही चलते आजु के सबले बड़का इवेन्ट बावे ।"
+      }
+    ],
+    "conjunctive_participle_cp": [
+      {
+        "id": "EV-BHTB-0024",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-24",
+        "license": "CC BY-SA 4.0",
+        "sentence": "खास क के भोजपुरी राष्ट्रगीत बटोहिया के ।"
+      },
+      {
+        "id": "EV-BHTB-0060",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-60",
+        "license": "CC BY-SA 4.0",
+        "sentence": "पढ़ - लिख के के नौकरी काहे करे के बा ?"
+      },
+      {
+        "id": "EV-BHTB-0087",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-87",
+        "license": "CC BY-SA 4.0",
+        "sentence": "पप्पू बनि के जीयल आसान ना होखे ।"
+      },
+      {
+        "id": "EV-BHTB-0088",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-88",
+        "license": "CC BY-SA 4.0",
+        "sentence": "ओकरा खातिर बहुते तेज दिमाग राखे के होला ।"
+      }
+    ],
+    "unclassified_ambiguous": [
+      {
+        "id": "EV-BHTB-0024",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-24",
+        "license": "CC BY-SA 4.0",
+        "sentence": "खास क के भोजपुरी राष्ट्रगीत बटोहिया के ।"
+      },
+      {
+        "id": "EV-IIT-0399",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=13102-13111",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "”जा झार के ."
+      },
+      {
+        "id": "EV-IIT-0400",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=13125-13134",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "अइहऽ अतवार के ."
+      },
+      {
+        "id": "EV-IIT-0438",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=15235-15257",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "अब ना त कब इलाज होई एह बेमार समाज के ।"
+      }
+    ],
+    "fused_ke_orthography": [
+      {
+        "id": "EV-BHTB-0046",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-46",
+        "license": "CC BY-SA 4.0",
+        "sentence": "मुल्के काहे पूरा दुनिया में सनसनी बा ।"
+      },
+      {
+        "id": "EV-BHTB-0136",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-34",
+        "license": "CC BY-SA 4.0",
+        "sentence": "अतने ना ओकराके तीन बोतल खूनो दिहले ।"
+      },
+      {
+        "id": "EV-BHTB-0180",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-79",
+        "license": "CC BY-SA 4.0",
+        "sentence": "रउरा एही स्वाभिमान के सम्मान होखेके चाहीं ?"
+      },
+      {
+        "id": "EV-BHTB-0228",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-127",
+        "license": "CC BY-SA 4.0",
+        "sentence": "बाकि फगुआ लउके त पहिले ।"
+      }
+    ],
+    "infinitival_modal_or_purpose": [
+      {
+        "id": "EV-BHTB-0060",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-60",
+        "license": "CC BY-SA 4.0",
+        "sentence": "पढ़ - लिख के के नौकरी काहे करे के बा ?"
+      },
+      {
+        "id": "EV-BHTB-0217",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-116",
+        "license": "CC BY-SA 4.0",
+        "sentence": "आजु ना त काल्हु ओकरा कटाहीं के बा ।"
+      },
+      {
+        "id": "EV-BHTB-0224",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-123",
+        "license": "CC BY-SA 4.0",
+        "sentence": "अब जवन होखे के बा तवन काल्हु सामने आइए जाई ।"
+      },
+      {
+        "id": "EV-BHTB-0238",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-137",
+        "license": "CC BY-SA 4.0",
+        "sentence": "ना त अकादमीओ के काम दोसरे भासा में करे के पड़ी ।"
+      }
+    ],
+    "ke_marked_nsubj_audit": [
+      {
+        "id": "EV-BHTB-0093",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f1-93",
+        "license": "CC BY-SA 4.0",
+        "sentence": "इटली के नागरिकता शायद आजु ले नइखी छोड़ले ।"
+      },
+      {
+        "id": "EV-BHTB-0117",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-15",
+        "license": "CC BY-SA 4.0",
+        "sentence": "दोसर विशेषता बा लेखक के व्यंग्य - विनोद के प्रवृत्ति ।"
+      },
+      {
+        "id": "EV-BHTB-0128",
+        "source": "UD_Bhojpuri-BHTB",
+        "ref": "bho_bhtb-ud-test.conllu sent_id=f2-26",
+        "license": "CC BY-SA 4.0",
+        "sentence": "हमार कलिग लोग के भी आँखि भरि आइल ।"
+      }
+    ],
+    "dom_or_obj_candidate": [
+      {
+        "id": "EV-IIT-0006",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=202-220",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "रेवन्त रिसी के लेके ओह पोखरा पर जाताड़ें ।"
+      },
+      {
+        "id": "EV-IIT-0016",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=562-573",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "जवानी कूटि-कूटि के भरल बा ।"
+      },
+      {
+        "id": "EV-IIT-0058",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=1928-1950",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "रउरा के छोड़ि के हमार एह संसार में के बा ?"
+      },
+      {
+        "id": "EV-IIT-0066",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=2172-2191",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "ना बाप के कइल बेटी ना भोगी… ।"
+      }
+    ],
+    "ditrans_or_recipient_or_gen_ambig": [
+      {
+        "id": "EV-IIT-0024",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=878-899",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "पाकिस्तान के मारि के हमार सिपाही ओकर छक्का छोड़ा दिहलन सऽ ।"
+      },
+      {
+        "id": "EV-IIT-0028",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=998-1016",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "हमरा के लूटि के कंगाल बना दिहलन सऽ ।"
+      },
+      {
+        "id": "EV-IIT-0245",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=7614-7623",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "के जबाब दे ?"
+      },
+      {
+        "id": "EV-IIT-0656",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=23581-23596",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "हमरा के कुछ बेसहे के कहलसि ह ।"
+      }
+    ],
+    "copular_pred_or_origin": [
+      {
+        "id": "EV-IIT-0055",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=1808-1818",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "”ई राधा के हऽ ?"
+      },
+      {
+        "id": "EV-IIT-0058",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=1928-1950",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "रउरा के छोड़ि के हमार एह संसार में के बा ?"
+      },
+      {
+        "id": "EV-IIT-0496",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=17920-17931",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "समस्या खाली उमिर के नइखे ।"
+      },
+      {
+        "id": "EV-IIT-0733",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=3 lines=25699-25713",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "खाली हरमुनियवे टोटल साढ़े पाँच हजार के हवे ।"
+      }
+    ],
+    "relational_pp_complement": [
+      {
+        "id": "EV-IIT-0271",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=8589-8614",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "ऊ अगिला पट्ठा के ओर ताक के कहलन- ‘का रे सुमेरवा !"
+      },
+      {
+        "id": "EV-IIT-0286",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=9124-9139",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "बचऊ महराज पैंतीस के पास पहुँचल रहलन ।"
+      },
+      {
+        "id": "EV-IIT-0313",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=10115-10142",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "ऊ दप से लाठी उठौलन और दलान के बाहर होय गइलन ।"
+      },
+      {
+        "id": "EV-IIT-0391",
+        "source": "IIT-BHU v1.3 (Project Varanasi)",
+        "ref": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=12827-12847",
+        "license": "CC BY-NC-SA 4.0",
+        "sentence": "दुकान के बीच में लागल बड़ा सा शीशा ."
+      }
+    ]
+  }
+}

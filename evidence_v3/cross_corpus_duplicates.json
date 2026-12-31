@@ -1,0 +1,223 @@
+{
+  "summary": {
+    "bhtb_total_sents": 357,
+    "bhtb_unique_sents": 267,
+    "bhtb_dup_groups": 89,
+    "iitbhu_total_sents": 7804,
+    "iitbhu_unique_sents": 6332,
+    "iitbhu_dup_groups": 988,
+    "bhltr_total_sents": 29749,
+    "bhltr_unique_sents": 28606,
+    "bhltr_dup_groups": 594,
+    "cross_corpus_overlap_count": 13,
+    "cross_corpus_pair_counts": {
+      "IITBHU+BHLTR": 13
+    }
+  },
+  "overlaps_sample_top100": [
+    {
+      "normalized_text": "अच्छा",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=14:L149711-149717"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L2929",
+        "BHLTR:training:L14435",
+        "BHLTR:training:L14850"
+      ]
+    },
+    {
+      "normalized_text": "आर",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=13:L130136-130141",
+        "IITBHU:doc_seq=13:L130327-130332",
+        "IITBHU:doc_seq=13:L130504-130509"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L3192",
+        "BHLTR:training:L15206",
+        "BHLTR:training:L24276"
+      ]
+    },
+    {
+      "normalized_text": "ऊ का",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=6:L56764-56774"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L11123"
+      ]
+    },
+    {
+      "normalized_text": "ओह",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=15:L159374-159379"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L1331",
+        "BHLTR:training:L19810",
+        "BHLTR:training:L20086"
+      ]
+    },
+    {
+      "normalized_text": "काहें",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=10:L98603-98608"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L518",
+        "BHLTR:training:L2994",
+        "BHLTR:training:L3777"
+      ]
+    },
+    {
+      "normalized_text": "चुप हो जा",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=11:L116738-116747",
+        "IITBHU:doc_seq=16:L199705-199714"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L20405"
+      ]
+    },
+    {
+      "normalized_text": "छी",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=15:L158145-158150"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L10459",
+        "BHLTR:training:L17365",
+        "BHLTR:training:L17766"
+      ]
+    },
+    {
+      "normalized_text": "जा",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=1:L3824-3829"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L777",
+        "BHLTR:training:L946",
+        "BHLTR:training:L9378"
+      ]
+    },
+    {
+      "normalized_text": "त",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=4:L33484-33489"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L7156",
+        "BHLTR:training:L15025",
+        "BHLTR:training:L23452"
+      ]
+    },
+    {
+      "normalized_text": "नहीं",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=16:L177170-177178"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L16251",
+        "BHLTR:training:L23814"
+      ]
+    },
+    {
+      "normalized_text": "ना",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=1:L437-442",
+        "IITBHU:doc_seq=1:L1885-1890",
+        "IITBHU:doc_seq=1:L1892-1897"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L15020",
+        "BHLTR:training:L20796"
+      ]
+    },
+    {
+      "normalized_text": "भाग",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=4:L38121-38126"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L14084",
+        "BHLTR:training:L20046"
+      ]
+    },
+    {
+      "normalized_text": "हम ना जाइब",
+      "corpora": [
+        "IITBHU",
+        "BHLTR"
+      ],
+      "bhtb_refs": [],
+      "iitbhu_refs": [
+        "IITBHU:doc_seq=1:L7357-7366"
+      ],
+      "bhltr_refs": [
+        "BHLTR:training:L15501"
+      ]
+    }
+  ]
+}
