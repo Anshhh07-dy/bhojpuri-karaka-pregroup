@@ -1,0 +1,55 @@
+Versions: lambeq=0.5.0, torch=2.16.0+cpu, transformers=5.27.1, numpy=2.6.0, pandas=3.1.2
+Executed with: /tmp/qnlp_cpu_venv/bin/python (CPU only; skipping Cell 1 !pip; Cell 5 encoders run separately to avoid timeout mixing)
+
+--- Cell idx=1 SKIPPED (!pip magic) ---
+
+=== Running Cell idx=2: # Cell 2: Imports, seeds, and evaluation criterion (ROLE_GT_ALL_INV & RSS) ===
+Ready. Seeds: [42, 43, 44, 45, 46, 47]
+STATUS: OK
+
+=== Running Cell idx=4: # Cell 3: Define benchmark families (and optional hook for adjudicated CSV) ===
+STATUS: OK
+
+=== Running Cell idx=6: # Cell 4: Classical baselines matching Naik et al. (2026) ===
+model         Bag-add Bag-bind Case-aware Seq-RNN
+family                                           
+BHO-BARE-ANIM     0/6      0/6        6/6     0/6
+BHO-DAT           0/6      6/6        6/6     1/6
+BHO-DUAL-KE       0/6      0/6        6/6     0/6
+HI-DAT            0/6      6/6        6/6     0/6
+STATUS: OK
+--- Cell idx=8 (# Cell 5: Evaluate MuRIL and XLM-RoBERTa (mean-pooled & CLS cosine distance)) DEFERRED to separate HF run ---
+
+=== Running Cell idx=10: # Cell 6: Build Bhojpuri & Hindi pregroup diagrams in lambeq and compile IQP circuits ===
+BHO-DAT R diagram codomain: s
+Compiled IQP circuit symbols (R): 13
+STATUS: OK
+
+=== Running Cell idx=11: # Cell 7: Exact statevector evaluation & finite-shot SNR check on compiled lambeq circuits ===
+    seed  shots  F(R,V3)    F(R,C)  D_role/SE snr_class reps_pass
+0     42    512      1.0  0.792939      11.56    Robust     20/20
+1     42   1024      1.0  0.792939      16.35    Robust     20/20
+2     42   4096      1.0  0.792939      32.70    Robust     20/20
+3     43    512      1.0  0.602515      18.38    Robust     20/20
+4     43   1024      1.0  0.602515      25.99    Robust     20/20
+5     43   4096      1.0  0.602515      51.98    Robust     20/20
+6     44    512      1.0  0.999806       0.31  Not res.      1/20
+7     44   1024      1.0  0.999806       0.45  Not res.      4/20
+8     44   4096      1.0  0.999806       0.89  Not res.      8/20
+9     45    512      1.0  0.999998       0.03  Not res.      0/20
+10    45   1024      1.0  0.999998       0.05  Not res.      0/20
+11    45   4096      1.0  0.999998       0.09  Not res.      0/20
+12    46    512      1.0  0.994939       1.61  Marginal     20/20
+13    46   1024      1.0  0.994939       2.28  Marginal     20/20
+14    46   4096      1.0  0.994939       4.56    Robust     20/20
+15    47    512      1.0  0.635389      17.14    Robust     20/20
+16    47   1024      1.0  0.635389      24.24    Robust     20/20
+17    47   4096      1.0  0.635389      48.48    Robust     20/20
+STATUS: OK
+
+=== Running Cell idx=12: # Cell 8: Save & optionally download results ===
+STATUS: FAILED (NameError: name 'df_enc' is not defined)
+Traceback (most recent call last):
+  File "<stdin>", line 44, in <module>
+  File "cell_12", line 5, in <module>
+NameError: name 'df_enc' is not defined

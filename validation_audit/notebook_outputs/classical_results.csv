@@ -1,0 +1,17 @@
+family,model,pass,mean_rss
+HI-DAT,Case-aware,6/6,1.0284
+HI-DAT,Bag-bind,6/6,0.197
+HI-DAT,Bag-add,0/6,-0.0
+HI-DAT,Seq-RNN,0/6,-0.2154
+BHO-DAT,Case-aware,6/6,0.7084
+BHO-DAT,Bag-bind,6/6,0.6508
+BHO-DAT,Bag-add,0/6,-0.0
+BHO-DAT,Seq-RNN,1/6,-0.0763
+BHO-DUAL-KE,Case-aware,6/6,0.8964
+BHO-DUAL-KE,Bag-bind,0/6,-0.0
+BHO-DUAL-KE,Bag-add,0/6,-0.0
+BHO-DUAL-KE,Seq-RNN,0/6,-0.1993
+BHO-BARE-ANIM,Case-aware,6/6,0.8183
+BHO-BARE-ANIM,Bag-bind,0/6,0.0
+BHO-BARE-ANIM,Bag-add,0/6,0.0
+BHO-BARE-ANIM,Seq-RNN,0/6,-0.1784
