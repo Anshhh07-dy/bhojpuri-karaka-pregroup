@@ -1,0 +1,825 @@
+{
+  "constructed_generalization": [
+    {
+      "id": "TEST-C-01",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "किताब",
+        "राम",
+        "सीता",
+        "के",
+        "देलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "राम",
+        "p": "सीता के",
+        "o": "किताब"
+      },
+      "phenomenon": "ditrans_osiv"
+    },
+    {
+      "id": "TEST-C-02",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "सीता",
+        "के",
+        "किताब",
+        "राम",
+        "देलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "राम",
+        "p": "सीता के",
+        "o": "किताब"
+      },
+      "phenomenon": "ditrans_iosv"
+    },
+    {
+      "id": "TEST-C-03",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "ऊ",
+        "हमरा",
+        "के",
+        "चिट्ठी",
+        "देलन"
+      ],
+      "gold_roles": {
+        "n_3h": "ऊ",
+        "p": "हमरा के",
+        "o": "चिट्ठी"
+      },
+      "phenomenon": "3h_pron_ditrans_siov"
+    },
+    {
+      "id": "TEST-C-04",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "चिट्ठी",
+        "हमरा",
+        "के",
+        "ऊ",
+        "देलन"
+      ],
+      "gold_roles": {
+        "n_3h": "ऊ",
+        "p": "हमरा के",
+        "o": "चिट्ठी"
+      },
+      "phenomenon": "3h_pron_ditrans_oisv"
+    },
+    {
+      "id": "TEST-C-05",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "हम",
+        "ओकरा",
+        "के",
+        "चिट्ठी",
+        "देनी"
+      ],
+      "gold_roles": {
+        "n_1sg": "हम",
+        "p": "ओकरा के",
+        "o": "चिट्ठी"
+      },
+      "phenomenon": "1sg_pron_ditrans"
+    },
+    {
+      "id": "TEST-C-06",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "बच्चा",
+        "खातिर",
+        "सुकन्या",
+        "दूध",
+        "लेलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "सुकन्या",
+        "ben": "बच्चा खातिर",
+        "o": "दूध"
+      },
+      "phenomenon": "khatir_scrambled"
+    },
+    {
+      "id": "TEST-C-07",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "दूध",
+        "बच्चा",
+        "बदे",
+        "सुकन्या",
+        "लेलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "सुकन्या",
+        "ben": "बच्चा बदे",
+        "o": "दूध"
+      },
+      "phenomenon": "bade_oisv"
+    },
+    {
+      "id": "TEST-C-08",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "बच्चा",
+        "ला",
+        "सुकन्या",
+        "दूध",
+        "लेलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "सुकन्या",
+        "ben": "बच्चा ला",
+        "o": "दूध"
+      },
+      "phenomenon": "la_isov"
+    },
+    {
+      "id": "TEST-C-09",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "सरिता",
+        "से",
+        "मोहन",
+        "बात_कइलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "मोहन",
+        "com": "सरिता से"
+      },
+      "phenomenon": "se_scrambled"
+    },
+    {
+      "id": "TEST-C-10",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "रउआ",
+        "हमरा",
+        "के",
+        "देखनीं"
+      ],
+      "gold_roles": {
+        "n_2hon": "रउआ",
+        "o": "हमरा के"
+      },
+      "phenomenon": "2hon_agr_role_rev"
+    },
+    {
+      "id": "TEST-C-11",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "राम",
+        "बच्चा",
+        "सभ",
+        "के",
+        "दूध",
+        "देलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "राम",
+        "p": "बच्चा सभ के",
+        "o": "दूध"
+      },
+      "phenomenon": "pl_sabh_before_ke_dat"
+    },
+    {
+      "id": "TEST-C-12",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "कल",
+        "राम",
+        "के",
+        "भाई",
+        "मोहन",
+        "के",
+        "देखलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "राम के भाई",
+        "o": "मोहन के"
+      },
+      "phenomenon": "adv_gen_dom"
+    },
+    {
+      "id": "TEST-C-13",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "हमरा",
+        "के",
+        "भाई",
+        "लागल_बा"
+      ],
+      "gold_roles": {
+        "exp": "हमरा के",
+        "n_nom": "भाई"
+      },
+      "phenomenon": "exp_with_animate_theme"
+    },
+    {
+      "id": "TEST-C-14",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "हमनी",
+        "के",
+        "भूख",
+        "लागल_बा"
+      ],
+      "gold_roles": {
+        "exp": "हमनी के",
+        "n_nom": "भूख"
+      },
+      "phenomenon": "1pl_exp"
+    },
+    {
+      "id": "TEST-C-15",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "पान",
+        "के",
+        "बीड़ा",
+        "बाप",
+        "थम्हवलन"
+      ],
+      "gold_roles": {
+        "n_3h": "बाप",
+        "o": "पान के बीड़ा"
+      },
+      "phenomenon": "gen_osv_locked"
+    },
+    {
+      "id": "TEST-C-16",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "accept",
+      "tokens": [
+        "मोहन",
+        "सीता",
+        "खातिर",
+        "चिट्ठी",
+        "लेलस"
+      ],
+      "gold_roles": {
+        "n_3nh": "मोहन",
+        "ben": "सीता खातिर",
+        "o": "चिट्ठी"
+      },
+      "phenomenon": "novel_ben_lexical"
+    },
+    {
+      "id": "TEST-N-01",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "राम",
+        "सीता",
+        "के",
+        "देलस",
+        "किताब"
+      ],
+      "gold_roles": null,
+      "phenomenon": "prohibited_sivo_no_extrap"
+    },
+    {
+      "id": "TEST-N-02",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "किताब",
+        "देलस",
+        "राम",
+        "सीता",
+        "के"
+      ],
+      "gold_roles": null,
+      "phenomenon": "prohibited_ovsi"
+    },
+    {
+      "id": "TEST-N-03",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "देलस",
+        "राम",
+        "किताब",
+        "सीता",
+        "के"
+      ],
+      "gold_roles": null,
+      "phenomenon": "prohibited_vsoi"
+    },
+    {
+      "id": "TEST-N-04",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "राम",
+        "पढ़लस",
+        "किताब"
+      ],
+      "gold_roles": null,
+      "phenomenon": "prohibited_svo_no_extrap"
+    },
+    {
+      "id": "TEST-N-05",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "ऊ",
+        "हमरा",
+        "के",
+        "चिट्ठी",
+        "देलस"
+      ],
+      "gold_roles": null,
+      "phenomenon": "3h_subj_3nh_verb_agr_mismatch"
+    },
+    {
+      "id": "TEST-N-06",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "राम",
+        "बच्चा",
+        "के",
+        "सभ",
+        "दूध",
+        "देलस"
+      ],
+      "gold_roles": null,
+      "phenomenon": "pl_sabh_after_ke_violation"
+    },
+    {
+      "id": "TEST-N-07",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "मोहन",
+        "को",
+        "सोहन",
+        "देखलस"
+      ],
+      "gold_roles": null,
+      "phenomenon": "hindi_ko_osv_probe"
+    },
+    {
+      "id": "TEST-N-08",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "सरिता",
+        "के",
+        "बाबूजी",
+        "ने",
+        "कुशल",
+        "के",
+        "डंटनी"
+      ],
+      "gold_roles": null,
+      "phenomenon": "hindi_ne_gen_probe"
+    },
+    {
+      "id": "TEST-N-09",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "बच्चा",
+        "खातिर",
+        "सुकन्या",
+        "दूध",
+        "पढ़लस"
+      ],
+      "gold_roles": null,
+      "phenomenon": "unlicensed_ben_with_trans_verb"
+    },
+    {
+      "id": "TEST-N-10",
+      "lang": "BHO",
+      "provenance": "constructed_heldout",
+      "expected": "reject",
+      "tokens": [
+        "राम",
+        "चिट्ठी",
+        "के",
+        "पढ़लस"
+      ],
+      "gold_roles": null,
+      "phenomenon": "inanimate_dom_novel"
+    }
+  ],
+  "authentic_unseen_corpus": [
+    {
+      "id": "TEST-IIT-01",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=295-309",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "इहवाँ",
+        "जिनिगी",
+        "के",
+        "कुछ",
+        "मोल",
+        "नइखे"
+      ],
+      "original_sentence": "इहवाँ जिनिगी के कुछ मोल नइखे ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-02",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=23084-23101",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "किछु",
+        "कीने",
+        "बेसाहे",
+        "के",
+        "होखे",
+        "त",
+        "बोल"
+      ],
+      "original_sentence": "किछु कीने बेसाहे के होखे त बोल ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-03",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=4 lines=30169-30184",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "अब",
+        "डकौतिया",
+        "जी",
+        "के",
+        "कइसे",
+        "भेंट",
+        "होखो"
+      ],
+      "original_sentence": "अब डकौतिया जी के कइसे भेंट होखो ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-04",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=5 lines=50371-50387",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "भलही",
+        "जान",
+        "दे",
+        "देबे",
+        "के",
+        "पड़े"
+      ],
+      "original_sentence": "भलही जान दे देबे के पड़े ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-05",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=7 lines=65957-65972",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "एगो",
+        "पुरान",
+        "मोटर",
+        "खरीद",
+        "के",
+        "आ",
+        "गइल"
+      ],
+      "original_sentence": "एगो पुरान मोटर खरीद के आ गइल ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-06",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=8 lines=71746-71759",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "लइकन",
+        "के",
+        "विशेष",
+        "लाभ",
+        "होई"
+      ],
+      "original_sentence": "लइकन के विशेष लाभ होई ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-07",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=9 lines=83151-83165",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "सभ",
+        "दुखन",
+        "से",
+        "मुक्ति",
+        "पा",
+        "गइलें"
+      ],
+      "original_sentence": "सभ दुखन से मुक्ति पा गइलें ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-08",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=11 lines=104654-104671",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "बाबा",
+        "के",
+        "आवाज",
+        "बड़ा",
+        "डूबल",
+        "डूबल",
+        "रहे"
+      ],
+      "original_sentence": "बाबा के आवाज बड़ा डूबल डूबल रहे ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-09",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=13 lines=135646-135660",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "उड़ि",
+        "जाता",
+        "पंछी",
+        "बसेरा",
+        "छोड़ि",
+        "के"
+      ],
+      "original_sentence": "उड़ि जाता पंछी बसेरा छोड़ि के ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-IIT-10",
+      "lang": "BHO",
+      "provenance": "unseen_iitbhu_corpus",
+      "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=15 lines=158723-158737",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "एहवाती",
+        "मेहरारू",
+        "के",
+        "चूरी",
+        "सुहाग",
+        "ह"
+      ],
+      "original_sentence": "एहवाती मेहरारू के चूरी सुहाग ह .",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-01",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-10",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "आईं",
+        "आ",
+        "सपरिवार",
+        "आईं"
+      ],
+      "original_sentence": "आईं आ सपरिवार आईं ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-02",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-59",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "बंदा",
+        "पहिले",
+        "अपना",
+        "बिआह",
+        "में",
+        "अझूराला"
+      ],
+      "original_sentence": "बंदा पहिले अपना बिआह में अझूराला ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-03",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-69",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "प्रियंका",
+        "चोपड़ा",
+        "के",
+        "बिआह",
+        "होखो"
+      ],
+      "original_sentence": "प्रियंका चोपड़ा के बिआह होखो ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-04",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-93",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "इटली",
+        "के",
+        "नागरिकता",
+        "शायद",
+        "आजु",
+        "ले",
+        "नइखी",
+        "छोड़ले"
+      ],
+      "original_sentence": "इटली के नागरिकता शायद आजु ले नइखी छोड़ले ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-05",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-15",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "दोसर",
+        "विशेषता",
+        "बा",
+        "लेखक",
+        "के",
+        "व्यंग्य",
+        "विनोद",
+        "के",
+        "प्रवृत्ति"
+      ],
+      "original_sentence": "दोसर विशेषता बा लेखक के व्यंग्य - विनोद के प्रवृत्ति ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-06",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-34",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "अतने",
+        "ना",
+        "ओकराके",
+        "तीन",
+        "बोतल",
+        "खूनो",
+        "दिहले"
+      ],
+      "original_sentence": "अतने ना ओकराके तीन बोतल खूनो दिहले ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-07",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-45",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "ऊ",
+        "जापान",
+        "गइल",
+        "रहन"
+      ],
+      "original_sentence": "ऊ जापान गइल रहन ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-08",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-82",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "आजुओ",
+        "लेखक",
+        "लोगन",
+        "पर",
+        "से",
+        "लोगन",
+        "के",
+        "भरोसा",
+        "नइखे",
+        "हटल"
+      ],
+      "original_sentence": "आजुओ लेखक लोगन पर से लोगन के भरोसा नइखे हटल ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-09",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-118",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "हर",
+        "हप्ता",
+        "एगो",
+        "खम्भा",
+        "खड़ा",
+        "कइल",
+        "आसान",
+        "ना",
+        "होखे"
+      ],
+      "original_sentence": "हर हप्ता एगो खम्भा खड़ा कइल आसान ना होखे ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    },
+    {
+      "id": "TEST-BHTB-10",
+      "lang": "BHO",
+      "provenance": "unseen_ud_bhtb_corpus",
+      "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-141",
+      "expected": "accept_corpus_unvalidated",
+      "tokens": [
+        "अब",
+        "रउए",
+        "बता",
+        "दीं",
+        "कि",
+        "हम",
+        "कहाँ",
+        "जाईं"
+      ],
+      "original_sentence": "अब रउए बता दीं कि हम कहाँ जाईं ।",
+      "gold_roles": null,
+      "phenomenon": "unseen_authentic_corpus"
+    }
+  ]
+}

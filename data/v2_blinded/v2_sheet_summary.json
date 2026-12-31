@@ -1,0 +1,124 @@
+{
+  "n_total": 190,
+  "source_type_counts": {
+    "iitbhu_corpus": 145,
+    "minimal_pair_proposed": 45
+  },
+  "part1_on_target_by_v1_category": {
+    "bare_obj_trans": {
+      "yes": 6,
+      "no": 21,
+      "borderline": 1
+    },
+    "ditrans_recip": {
+      "no": 5,
+      "borderline": 2,
+      "yes": 1
+    },
+    "ke_obj_trans": {
+      "yes": 11,
+      "borderline": 6,
+      "no": 15
+    },
+    "ke_poss": {
+      "borderline": 2,
+      "yes": 24,
+      "no": 4
+    },
+    "non_sov_or_front": {
+      "no": 14,
+      "yes": 6
+    },
+    "perf_trans_no_ne": {
+      "yes": 21,
+      "borderline": 2,
+      "no": 1
+    }
+  },
+  "part1_overall_on_target": {
+    "no": 60,
+    "borderline": 13,
+    "yes": 69
+  },
+  "v2_reclassified_counts": {
+    "genitive_relational_clean": 24,
+    "perf_trans_no_ne_clean": 21,
+    "intransitive_or_modal": 16,
+    "dom_transitive": 11,
+    "copula_or_origin": 9,
+    "vocative_or_adverb_final": 8,
+    "passive_or_naming": 6,
+    "experiencer_dative": 6,
+    "bare_obj_trans_clean": 6,
+    "postverbal_extraposition": 6,
+    "ditrans_or_caus_ke": 4,
+    "part2_scrambled_OSV": 4,
+    "part2_role_reversed": 4,
+    "part2_original_proposed": 4,
+    "part2_corpus_seed": 3,
+    "ditrans_or_3arg_borderline": 2,
+    "genitive_relational": 2,
+    "fragment_or_horoscope": 2,
+    "perf_trans_prodrop_or_uncertain": 2,
+    "genitive_horoscope": 2,
+    "plural_clitic_final": 2,
+    "fragment_or_verbless": 2,
+    "part2_hindi_ne_probe": 2,
+    "part2_hindi_ne_ko_probe": 2,
+    "ditrans_recip_clean": 1,
+    "ke_obj_or_gen_uncertain": 1,
+    "nonfinite_purpose_ke": 1,
+    "fragment_or_participial": 1,
+    "dative_possessive": 1,
+    "conjunctive_participle": 1,
+    "temporal_or_typo_ke": 1,
+    "dom_transitive_scrambled": 1,
+    "bare_obj_trans_prodrop": 1,
+    "direct_quote_final": 1,
+    "chunker_error_vgnf": 1,
+    "part2_unmarked_anim_test": 1,
+    "part2_scrambled_OSIV": 1,
+    "part2_scrambled_IOV": 1,
+    "part2_scrambled_OISV": 1,
+    "part2_possessive_frame": 1,
+    "part2_recipient_frame": 1,
+    "part2_double_ke_frame": 1,
+    "part2_double_ke_scrambled": 1,
+    "part2_original_khatir": 1,
+    "part2_scrambled_khatir": 1,
+    "part2_ke_substitution": 1,
+    "part2_ke_gen_reading": 1,
+    "part2_original_se_addr": 1,
+    "part2_scrambled_se": 1,
+    "part2_role_reversed_se": 1,
+    "part2_postverbal_se": 1,
+    "part2_split_ke_ungramm": 1,
+    "part2_postverbal_O": 1,
+    "part2_original_exp": 1,
+    "part2_scrambled_exp": 1,
+    "part2_poss_reading_contrast": 1,
+    "part2_hindi_ko_probe": 1,
+    "part2_without_dom_ke": 1,
+    "part2_hindi_ko_kar_probe": 1,
+    "part2_postverbal_dom": 1,
+    "part2_1sg_subj": 1,
+    "part2_scrambled_1sg": 1,
+    "part2_role_rev_agr_match": 1,
+    "part2_agr_mismatch_ctrl": 1
+  },
+  "pilot_n": 28,
+  "pilot_source_counts": {
+    "iitbhu_corpus": 17,
+    "minimal_pair_proposed": 11
+  },
+  "pilot_mp_families_count": 12,
+  "pass2_pairs_n": 36,
+  "blinding_leak_checks_passed": [
+    "full_annotator_1_blind.csv",
+    "full_annotator_2_blind.csv",
+    "pilot_annotator_1.csv",
+    "pilot_annotator_2.csv",
+    "paired_pass2_annotator_1.csv",
+    "paired_pass2_annotator_2.csv"
+  ]
+}

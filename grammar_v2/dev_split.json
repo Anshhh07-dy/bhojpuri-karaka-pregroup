@@ -1,0 +1,524 @@
+[
+  {
+    "id": "DEV-HI-01",
+    "lang": "HI",
+    "provenance": "ds2019_published",
+    "expected": "accept",
+    "tokens": [
+      "गाना",
+      "टीना",
+      "ने",
+      "गाया"
+    ],
+    "gold_roles": {
+      "n": "टीना ने",
+      "o": "गाना"
+    },
+    "phenomenon": "hi_osv_erg"
+  },
+  {
+    "id": "DEV-HI-02",
+    "lang": "HI",
+    "provenance": "ds2019_published",
+    "expected": "accept",
+    "tokens": [
+      "किताब",
+      "सीता",
+      "को",
+      "राम",
+      "ने",
+      "दी"
+    ],
+    "gold_roles": {
+      "n": "राम ने",
+      "p": "सीता को",
+      "o": "किताब"
+    },
+    "phenomenon": "hi_oisv_ditrans"
+  },
+  {
+    "id": "DEV-HI-03",
+    "lang": "HI",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "ने",
+      "राम",
+      "किताब",
+      "देखा"
+    ],
+    "gold_roles": null,
+    "phenomenon": "dangling_ne"
+  },
+  {
+    "id": "DEV-BHO-01",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "राम",
+      "किताब",
+      "पढ़लस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "o": "किताब"
+    },
+    "phenomenon": "bare_sov_no_ne"
+  },
+  {
+    "id": "DEV-BHO-02",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "किताब",
+      "राम",
+      "पढ़लस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "o": "किताब"
+    },
+    "phenomenon": "bare_osv"
+  },
+  {
+    "id": "DEV-BHO-03",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "मोहन",
+      "सोहन",
+      "के",
+      "देखलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "मोहन",
+      "o": "सोहन के"
+    },
+    "phenomenon": "dom_sov"
+  },
+  {
+    "id": "DEV-BHO-04",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "सोहन",
+      "के",
+      "मोहन",
+      "देखलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "मोहन",
+      "o": "सोहन के"
+    },
+    "phenomenon": "dom_osv"
+  },
+  {
+    "id": "DEV-BHO-05",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "राम",
+      "सीता",
+      "के",
+      "किताब",
+      "देलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "p": "सीता के",
+      "o": "किताब"
+    },
+    "phenomenon": "ditrans_siov"
+  },
+  {
+    "id": "DEV-BHO-06",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "किताब",
+      "सीता",
+      "के",
+      "राम",
+      "देलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "p": "सीता के",
+      "o": "किताब"
+    },
+    "phenomenon": "ditrans_oisv"
+  },
+  {
+    "id": "DEV-BHO-07",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "सीता",
+      "के",
+      "राम",
+      "किताब",
+      "देलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "p": "सीता के",
+      "o": "किताब"
+    },
+    "phenomenon": "ditrans_isov"
+  },
+  {
+    "id": "DEV-BHO-08",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "राम",
+      "किताब",
+      "सीता",
+      "के",
+      "देलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम",
+      "p": "सीता के",
+      "o": "किताब"
+    },
+    "phenomenon": "ditrans_soiv"
+  },
+  {
+    "id": "DEV-BHO-09",
+    "lang": "BHO",
+    "provenance": "corpus_seed_iitbhu",
+    "expected": "accept",
+    "tokens": [
+      "कुशल",
+      "के",
+      "बाबूजी",
+      "सरिता",
+      "के",
+      "डंटनी"
+    ],
+    "gold_roles": {
+      "n_3h": "कुशल के बाबूजी",
+      "o": "सरिता के"
+    },
+    "phenomenon": "ke_gen_plus_dom"
+  },
+  {
+    "id": "DEV-BHO-10",
+    "lang": "BHO",
+    "provenance": "corpus_seed_iitbhu",
+    "expected": "accept",
+    "tokens": [
+      "बाप",
+      "पान",
+      "के",
+      "बीड़ा",
+      "थम्हवलन"
+    ],
+    "gold_roles": {
+      "n_3h": "बाप",
+      "o": "पान के बीड़ा"
+    },
+    "phenomenon": "ke_gen"
+  },
+  {
+    "id": "DEV-BHO-11",
+    "lang": "BHO",
+    "provenance": "corpus_seed_iitbhu",
+    "expected": "accept",
+    "tokens": [
+      "हमरा",
+      "के",
+      "लूटि",
+      "के",
+      "कंगाल",
+      "बना_दिहलन_सऽ"
+    ],
+    "gold_roles": null,
+    "phenomenon": "ke_dom_plus_cp"
+  },
+  {
+    "id": "DEV-BHO-12",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "हमरा",
+      "के",
+      "भूख",
+      "लागल_बा"
+    ],
+    "gold_roles": {
+      "exp": "हमरा के",
+      "n_nom": "भूख"
+    },
+    "phenomenon": "ke_exp"
+  },
+  {
+    "id": "DEV-BHO-13",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "भूख",
+      "हमरा",
+      "के",
+      "लागल_बा"
+    ],
+    "gold_roles": {
+      "exp": "हमरा के",
+      "n_nom": "भूख"
+    },
+    "phenomenon": "ke_exp_scr"
+  },
+  {
+    "id": "DEV-BHO-14",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "राम",
+      "के",
+      "भाई",
+      "सोहन",
+      "के",
+      "किताब",
+      "देलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "राम के भाई",
+      "p": "सोहन के",
+      "o": "किताब"
+    },
+    "phenomenon": "dual_ke_ambig",
+    "expected_ambig_anim": 2
+  },
+  {
+    "id": "DEV-BHO-15",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "मोहन",
+      "सोहन",
+      "देखलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "मोहन",
+      "o": "सोहन"
+    },
+    "phenomenon": "bare_anim_ambig",
+    "expected_ambig_anim": 2
+  },
+  {
+    "id": "DEV-BHO-16",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "सुकन्या",
+      "बच्चा",
+      "खातिर",
+      "दूध",
+      "लेलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "सुकन्या",
+      "ben": "बच्चा खातिर",
+      "o": "दूध"
+    },
+    "phenomenon": "ben_khatir"
+  },
+  {
+    "id": "DEV-BHO-17",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "मोहन",
+      "सरिता",
+      "से",
+      "बात_कइलस"
+    ],
+    "gold_roles": {
+      "n_3nh": "मोहन",
+      "com": "सरिता से"
+    },
+    "phenomenon": "com_se"
+  },
+  {
+    "id": "DEV-BHO-18",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "accept",
+    "tokens": [
+      "हम",
+      "लड़का",
+      "लोग",
+      "के",
+      "देखनी"
+    ],
+    "gold_roles": {
+      "n_1sg": "हम",
+      "o": "लड़का लोग के"
+    },
+    "phenomenon": "pl_before_ke"
+  },
+  {
+    "id": "DEV-BHO-EXT01",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "extrap_only",
+    "tokens": [
+      "बाप",
+      "थम्हवलन",
+      "पान",
+      "के",
+      "बीड़ा"
+    ],
+    "gold_roles": {
+      "n_3h": "बाप",
+      "o": "पान के बीड़ा"
+    },
+    "phenomenon": "postverbal_o"
+  },
+  {
+    "id": "DEV-BHO-EXT02",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "extrap_only",
+    "tokens": [
+      "मोहन",
+      "बात_कइलस",
+      "सरिता",
+      "से"
+    ],
+    "gold_roles": {
+      "n_3nh": "मोहन",
+      "com": "सरिता से"
+    },
+    "phenomenon": "postverbal_se"
+  },
+  {
+    "id": "DEV-NEG-01",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "राम",
+      "ने",
+      "किताब",
+      "पढ़लस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "hindi_ne_probe"
+  },
+  {
+    "id": "DEV-NEG-02",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "राम",
+      "ने",
+      "सीता",
+      "को",
+      "किताब",
+      "देलस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "hindi_ne_ko_probe"
+  },
+  {
+    "id": "DEV-NEG-03",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "मुझको",
+      "भूख",
+      "लागल_बा"
+    ],
+    "gold_roles": null,
+    "phenomenon": "hindi_fused_ko_probe"
+  },
+  {
+    "id": "DEV-NEG-04",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "हम",
+      "रउआ",
+      "के",
+      "देखलस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "agr_mismatch"
+  },
+  {
+    "id": "DEV-NEG-05",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "हम",
+      "लड़का",
+      "के",
+      "लोग",
+      "देखनी"
+    ],
+    "gold_roles": null,
+    "phenomenon": "pl_after_ke_violation"
+  },
+  {
+    "id": "DEV-NEG-06",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "के",
+      "राम",
+      "सीता",
+      "किताब",
+      "देलस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "dangling_ke"
+  },
+  {
+    "id": "DEV-NEG-07",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "राम",
+      "किताब",
+      "के",
+      "पढ़लस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "inanimate_dom"
+  },
+  {
+    "id": "DEV-NEG-08",
+    "lang": "BHO",
+    "provenance": "constructed_dev",
+    "expected": "reject",
+    "tokens": [
+      "हमरा",
+      "किताब",
+      "पढ़लस"
+    ],
+    "gold_roles": null,
+    "phenomenon": "bare_oblique_subj"
+  }
+]

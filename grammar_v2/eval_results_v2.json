@@ -1,0 +1,3203 @@
+{
+  "splits": {
+    "dev_bhojpuri": [
+      {
+        "model": "hindi_karaka",
+        "pos_covered": 0,
+        "pos_total": 18,
+        "coverage": 0.0,
+        "neg_false_accept": 2,
+        "neg_total": 10,
+        "false_accept_rate": 0.2,
+        "precision": 0.0,
+        "role_acc_any_reading": 0.0,
+        "role_ok": 0,
+        "role_total": 17,
+        "mean_readings": null,
+        "ambig_pct": null,
+        "oov_fails": 1,
+        "syntax_fails": 17,
+        "details": [
+          {
+            "id": "DEV-BHO-01",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-02",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-03",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सोहन_के"
+          },
+          {
+            "id": "DEV-BHO-04",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_1"
+          },
+          {
+            "id": "DEV-BHO-05",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "DEV-BHO-06",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "DEV-BHO-07",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "DEV-BHO-08",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सीता_के"
+          },
+          {
+            "id": "DEV-BHO-09",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सरिता_के"
+          },
+          {
+            "id": "DEV-BHO-10",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-11",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:हमरा_के"
+          },
+          {
+            "id": "DEV-BHO-12",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 1}_vs_verb_slots={'p': 1}"
+          },
+          {
+            "id": "DEV-BHO-13",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:हमरा_के"
+          },
+          {
+            "id": "DEV-BHO-14",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "DEV-BHO-15",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-16",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "DEV-BHO-17",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 1, 'com': 1}_vs_verb_slots={'com': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-18",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:लोग"
+          },
+          {
+            "id": "DEV-BHO-EXT01",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-BHO-EXT02",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 1, 'com': 1}_vs_verb_slots={'com': 1, 'n': 1}"
+          },
+          {
+            "id": "DEV-NEG-01",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n": "राम ने"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-NEG-02",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता को",
+              "n": "राम ने"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-NEG-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_1_args_got_2"
+          },
+          {
+            "id": "DEV-NEG-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:रउआ_के"
+          },
+          {
+            "id": "DEV-NEG-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:लोग"
+          },
+          {
+            "id": "DEV-NEG-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "dangling_postposition:के"
+          },
+          {
+            "id": "DEV-NEG-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:किताब_के"
+          },
+          {
+            "id": "DEV-NEG-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          }
+        ]
+      },
+      {
+        "model": "bho_mono_ke",
+        "pos_covered": 12,
+        "pos_total": 18,
+        "coverage": 0.6667,
+        "neg_false_accept": 0,
+        "neg_total": 10,
+        "false_accept_rate": 0.0,
+        "precision": 1.0,
+        "role_acc_any_reading": 0.7059,
+        "role_ok": 12,
+        "role_total": 17,
+        "mean_readings": 1.667,
+        "ambig_pct": 0.6667,
+        "oov_fails": 0,
+        "syntax_fails": 6,
+        "details": [
+          {
+            "id": "DEV-BHO-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सोहन के",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "o": "सोहन के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "p": "सीता के",
+              "n_3nh": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-09",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "DEV-BHO-10",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "inanimate_dom_blocked:पान_के"
+          },
+          {
+            "id": "DEV-BHO-11",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "unlicensed_participle_after:लूटि"
+          },
+          {
+            "id": "DEV-BHO-12",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'p': 1, 'n_3nh': 1}_vs_verb_slots={'n_nom': 1, 'exp': 1}"
+          },
+          {
+            "id": "DEV-BHO-13",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 1, 'p': 1}_vs_verb_slots={'n_nom': 1, 'exp': 1}"
+          },
+          {
+            "id": "DEV-BHO-14",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_4"
+          },
+          {
+            "id": "DEV-BHO-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "ben": "बच्चा खातिर",
+              "n_3nh": "सुकन्या"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-17",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "com": "सरिता से",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-18",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "लड़का लोग के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-EXT01",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "inanimate_dom_blocked:पान_के"
+          },
+          {
+            "id": "DEV-BHO-EXT02",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "no_type_level_proof_to_s:reduced_start=n_3nh · com^r · n_3nh^r · s · com visited=4"
+          },
+          {
+            "id": "DEV-NEG-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:मुझको"
+          },
+          {
+            "id": "DEV-NEG-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_1sg': 1, 'p': 1}_vs_verb_slots={'o': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "DEV-NEG-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "plural_clitic_after_postposition:के_लोग"
+          },
+          {
+            "id": "DEV-NEG-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "dangling_postposition:के"
+          },
+          {
+            "id": "DEV-NEG-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "inanimate_dom_blocked:किताब_के"
+          },
+          {
+            "id": "DEV-NEG-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "unmarked_oblique_pronoun:हमरा"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke",
+        "pos_covered": 18,
+        "pos_total": 18,
+        "coverage": 1.0,
+        "neg_false_accept": 0,
+        "neg_total": 10,
+        "false_accept_rate": 0.0,
+        "precision": 1.0,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 17,
+        "role_total": 17,
+        "mean_readings": 1.611,
+        "ambig_pct": 0.5,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "DEV-BHO-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सोहन के",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "o": "सोहन के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "p": "सीता के",
+              "n_3nh": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सरिता के",
+              "n_3h": "कुशल के बाबूजी"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "पान के बीड़ा",
+              "n_3h": "बाप"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "exp": "हमरा के",
+              "n_nom": "भूख"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 4,
+            "roles": {
+              "o": "सोहन के किताब",
+              "n_3nh": "भाई",
+              "p": "राम के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "ben": "बच्चा खातिर",
+              "n_3nh": "सुकन्या"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-17",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "com": "सरिता से",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-18",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "लड़का लोग के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-EXT01",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:पान_के"
+          },
+          {
+            "id": "DEV-BHO-EXT02",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "no_type_level_proof_to_s:reduced_start=n_3nh · com^r · n_3nh^r · s · com visited=4"
+          },
+          {
+            "id": "DEV-NEG-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:मुझको"
+          },
+          {
+            "id": "DEV-NEG-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:रउआ_के"
+          },
+          {
+            "id": "DEV-NEG-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:लड़का_के"
+          },
+          {
+            "id": "DEV-NEG-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "dangling_postposition:के"
+          },
+          {
+            "id": "DEV-NEG-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:किताब_के"
+          },
+          {
+            "id": "DEV-NEG-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "unmarked_oblique_pronoun:हमरा"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke+anim",
+        "pos_covered": 18,
+        "pos_total": 18,
+        "coverage": 1.0,
+        "neg_false_accept": 0,
+        "neg_total": 10,
+        "false_accept_rate": 0.0,
+        "precision": 1.0,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 17,
+        "role_total": 17,
+        "mean_readings": 1.111,
+        "ambig_pct": 0.1111,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "DEV-BHO-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "राम",
+              "o": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सोहन के",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "o": "सोहन के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "राम",
+              "o": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सरिता के",
+              "n_3h": "कुशल के बाबूजी"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "पान के बीड़ा",
+              "n_3h": "बाप"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "exp": "हमरा के",
+              "n_nom": "भूख"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन के किताब",
+              "n_3nh": "भाई",
+              "p": "राम के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "ben": "बच्चा खातिर",
+              "n_3nh": "सुकन्या"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-17",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "com": "सरिता से",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-18",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "लड़का लोग के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-EXT01",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:पान_के"
+          },
+          {
+            "id": "DEV-BHO-EXT02",
+            "expected": "extrap_only",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "no_type_level_proof_to_s:reduced_start=n_3nh · com^r · n_3nh^r · s · com visited=4"
+          },
+          {
+            "id": "DEV-NEG-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:मुझको"
+          },
+          {
+            "id": "DEV-NEG-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:रउआ_के"
+          },
+          {
+            "id": "DEV-NEG-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:लड़का_के"
+          },
+          {
+            "id": "DEV-NEG-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "dangling_postposition:के"
+          },
+          {
+            "id": "DEV-NEG-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:किताब_के"
+          },
+          {
+            "id": "DEV-NEG-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "unmarked_oblique_pronoun:हमरा"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke+anim+E1",
+        "pos_covered": 20,
+        "pos_total": 20,
+        "coverage": 1.0,
+        "neg_false_accept": 0,
+        "neg_total": 8,
+        "false_accept_rate": 0.0,
+        "precision": 1.0,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 19,
+        "role_total": 19,
+        "mean_readings": 1.1,
+        "ambig_pct": 0.1,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "DEV-BHO-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "राम",
+              "o": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सोहन के",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "o": "सोहन के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "राम",
+              "o": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "n_3nh": "राम",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "सरिता के",
+              "n_3h": "कुशल के बाबूजी"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "पान के बीड़ा",
+              "n_3h": "बाप"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "exp": "हमरा के",
+              "n_nom": "भूख"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन के किताब",
+              "n_3nh": "भाई",
+              "p": "राम के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सोहन",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "ben": "बच्चा खातिर",
+              "n_3nh": "सुकन्या"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-17",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "com": "सरिता से",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-18",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "लड़का लोग के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-EXT01",
+            "expected": "extrap_only",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "बाप",
+              "o": "पान के बीड़ा"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-BHO-EXT02",
+            "expected": "extrap_only",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "com": "सरिता से"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "DEV-NEG-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "DEV-NEG-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:मुझको"
+          },
+          {
+            "id": "DEV-NEG-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:रउआ_के"
+          },
+          {
+            "id": "DEV-NEG-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:लड़का_के"
+          },
+          {
+            "id": "DEV-NEG-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "dangling_postposition:के"
+          },
+          {
+            "id": "DEV-NEG-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:किताब_के"
+          },
+          {
+            "id": "DEV-NEG-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "unmarked_oblique_pronoun:हमरा"
+          }
+        ]
+      },
+      {
+        "model": "SOV-positional",
+        "pos_covered": 17,
+        "pos_total": 17,
+        "coverage": 1.0,
+        "neg_false_accept": null,
+        "neg_total": 8,
+        "false_accept_rate": null,
+        "precision": null,
+        "role_acc_any_reading": 0.2353,
+        "role_ok": 4,
+        "role_total": 17,
+        "mean_readings": 1.0,
+        "ambig_pct": 0.0,
+        "note": "Accepts every string blindly (cannot reject ungrammaticality or scramble)"
+      }
+    ],
+    "heldout_constructed": [
+      {
+        "model": "hindi_karaka",
+        "pos_covered": 0,
+        "pos_total": 16,
+        "coverage": 0.0,
+        "neg_false_accept": 0,
+        "neg_total": 10,
+        "false_accept_rate": 0.0,
+        "precision": null,
+        "role_acc_any_reading": 0.0,
+        "role_ok": 0,
+        "role_total": 16,
+        "mean_readings": null,
+        "ambig_pct": null,
+        "oov_fails": 3,
+        "syntax_fails": 13,
+        "details": [
+          {
+            "id": "TEST-C-01",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सीता_के"
+          },
+          {
+            "id": "TEST-C-02",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "TEST-C-03",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "TEST-C-04",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "TEST-C-05",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "TEST-C-06",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-C-07",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:बदे"
+          },
+          {
+            "id": "TEST-C-08",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ला"
+          },
+          {
+            "id": "TEST-C-09",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'com': 1, 'n_unm': 1}_vs_verb_slots={'com': 1, 'n': 1}"
+          },
+          {
+            "id": "TEST-C-10",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:हमरा_के"
+          },
+          {
+            "id": "TEST-C-11",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:सभ"
+          },
+          {
+            "id": "TEST-C-12",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:मोहन_के"
+          },
+          {
+            "id": "TEST-C-13",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 1}_vs_verb_slots={'p': 1}"
+          },
+          {
+            "id": "TEST-C-14",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 1}_vs_verb_slots={'p': 1}"
+          },
+          {
+            "id": "TEST-C-15",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "TEST-C-16",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-N-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सीता_के"
+          },
+          {
+            "id": "TEST-N-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सीता_के"
+          },
+          {
+            "id": "TEST-N-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:सीता_के"
+          },
+          {
+            "id": "TEST-N-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_unm': 2}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "TEST-N-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_3_args_got_2"
+          },
+          {
+            "id": "TEST-N-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:सभ"
+          },
+          {
+            "id": "TEST-N-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'p': 1, 'n_unm': 1}_vs_verb_slots={'o': 1, 'n': 1}"
+          },
+          {
+            "id": "TEST-N-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:कुशल_के"
+          },
+          {
+            "id": "TEST-N-09",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-N-10",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "split_or_dangling_genitive:चिट्ठी_के"
+          }
+        ]
+      },
+      {
+        "model": "bho_mono_ke",
+        "pos_covered": 12,
+        "pos_total": 16,
+        "coverage": 0.75,
+        "neg_false_accept": 1,
+        "neg_total": 10,
+        "false_accept_rate": 0.1,
+        "precision": 0.9231,
+        "role_acc_any_reading": 0.75,
+        "role_ok": 12,
+        "role_total": 16,
+        "mean_readings": 1.583,
+        "ambig_pct": 0.5833,
+        "oov_fails": 0,
+        "syntax_fails": 4,
+        "details": [
+          {
+            "id": "TEST-C-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "हमरा के",
+              "n_3h": "ऊ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "ऊ",
+              "o": "चिट्ठी",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "ओकरा के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा खातिर"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सुकन्या",
+              "ben": "बच्चा बदे",
+              "n_3nh": "दूध"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा ला"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "com": "सरिता से"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के",
+              "n_2hon": "रउआ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "p": "बच्चा सभ के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-12",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-C-13",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'p': 1, 'n_3nh': 1}_vs_verb_slots={'n_nom': 1, 'exp': 1}"
+          },
+          {
+            "id": "TEST-C-14",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'p': 1, 'n_3nh': 1}_vs_verb_slots={'n_nom': 1, 'exp': 1}"
+          },
+          {
+            "id": "TEST-C-15",
+            "expected": "accept",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "inanimate_dom_blocked:पान_के"
+          },
+          {
+            "id": "TEST-C-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "चिट्ठी",
+              "ben": "सीता खातिर",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 2, 'p': 1}_vs_verb_slots={'o': 1, 'p': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "TEST-N-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 2, 'p': 1}_vs_verb_slots={'o': 1, 'p': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "TEST-N-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 2, 'p': 1}_vs_verb_slots={'o': 1, 'p': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "TEST-N-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 2}_vs_verb_slots={'o': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "TEST-N-05",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "चिट्ठी",
+              "o": "ऊ",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "plural_clitic_after_postposition:के_सभ"
+          },
+          {
+            "id": "TEST-N-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:को"
+          },
+          {
+            "id": "TEST-N-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "TEST-N-09",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-N-10",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "inanimate_dom_blocked:चिट्ठी_के"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke",
+        "pos_covered": 16,
+        "pos_total": 16,
+        "coverage": 1.0,
+        "neg_false_accept": 1,
+        "neg_total": 10,
+        "false_accept_rate": 0.1,
+        "precision": 0.9412,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 16,
+        "role_total": 16,
+        "mean_readings": 1.438,
+        "ambig_pct": 0.4375,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "TEST-C-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "राम",
+              "n_3nh": "किताब",
+              "p": "सीता के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "हमरा के",
+              "n_3h": "ऊ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "ऊ",
+              "o": "चिट्ठी",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "ओकरा के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा खातिर"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "सुकन्या",
+              "ben": "बच्चा बदे",
+              "n_3nh": "दूध"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा ला"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "com": "सरिता से"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के",
+              "n_2hon": "रउआ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "दूध",
+              "p": "बच्चा सभ के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "मोहन के",
+              "n_3nh": "राम के भाई"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भाई",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमनी के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "बाप",
+              "o": "पान के बीड़ा"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 2,
+            "roles": {
+              "o": "चिट्ठी",
+              "ben": "सीता खातिर",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "type_mismatch:args={'n_3nh': 2}_vs_verb_slots={'o': 1, 'n_3nh': 1}"
+          },
+          {
+            "id": "TEST-N-05",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "चिट्ठी",
+              "o": "ऊ",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:बच्चा_के"
+          },
+          {
+            "id": "TEST-N-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:को"
+          },
+          {
+            "id": "TEST-N-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "TEST-N-09",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "arity_mismatch:verb_expects_2_args_got_3"
+          },
+          {
+            "id": "TEST-N-10",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:चिट्ठी_के"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke+anim",
+        "pos_covered": 16,
+        "pos_total": 16,
+        "coverage": 1.0,
+        "neg_false_accept": 0,
+        "neg_total": 10,
+        "false_accept_rate": 0.0,
+        "precision": 1.0,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 16,
+        "role_total": 16,
+        "mean_readings": 1.0,
+        "ambig_pct": 0.0,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "TEST-C-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "p": "सीता के",
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "हमरा के",
+              "n_3h": "ऊ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "ऊ",
+              "o": "चिट्ठी",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "ओकरा के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा खातिर"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "सुकन्या",
+              "o": "दूध",
+              "ben": "बच्चा बदे"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा ला"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "com": "सरिता से"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के",
+              "n_2hon": "रउआ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "p": "बच्चा सभ के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "मोहन के",
+              "n_3nh": "राम के भाई"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भाई",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमनी के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "बाप",
+              "o": "पान के बीड़ा"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "ben": "सीता खातिर",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-01",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-04",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "selectional_inanimate_agent_filtered"
+          },
+          {
+            "id": "TEST-N-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:हमरा_के"
+          },
+          {
+            "id": "TEST-N-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:बच्चा_के"
+          },
+          {
+            "id": "TEST-N-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:को"
+          },
+          {
+            "id": "TEST-N-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "TEST-N-09",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "selectional_inanimate_agent_filtered"
+          },
+          {
+            "id": "TEST-N-10",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:चिट्ठी_के"
+          }
+        ]
+      },
+      {
+        "model": "bho_poly_ke+anim+E1",
+        "pos_covered": 16,
+        "pos_total": 16,
+        "coverage": 1.0,
+        "neg_false_accept": 2,
+        "neg_total": 10,
+        "false_accept_rate": 0.2,
+        "precision": 0.8889,
+        "role_acc_any_reading": 1.0,
+        "role_ok": 16,
+        "role_total": 16,
+        "mean_readings": 1.0,
+        "ambig_pct": 0.0,
+        "oov_fails": 0,
+        "syntax_fails": 0,
+        "details": [
+          {
+            "id": "TEST-C-01",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "p": "सीता के",
+              "o": "किताब",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-02",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "किताब",
+              "p": "सीता के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-03",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "हमरा के",
+              "n_3h": "ऊ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-04",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "ऊ",
+              "o": "चिट्ठी",
+              "p": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-05",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "p": "ओकरा के",
+              "n_1sg": "हम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-06",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा खातिर"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-07",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "सुकन्या",
+              "o": "दूध",
+              "ben": "बच्चा बदे"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-08",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "n_3nh": "सुकन्या",
+              "ben": "बच्चा ला"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-09",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "मोहन",
+              "com": "सरिता से"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-10",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "हमरा के",
+              "n_2hon": "रउआ"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-11",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "दूध",
+              "p": "बच्चा सभ के",
+              "n_3nh": "राम"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-12",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "मोहन के",
+              "n_3nh": "राम के भाई"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-13",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भाई",
+              "exp": "हमरा के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-14",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_nom": "भूख",
+              "exp": "हमनी के"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-15",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3h": "बाप",
+              "o": "पान के बीड़ा"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-C-16",
+            "expected": "accept",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "o": "चिट्ठी",
+              "ben": "सीता खातिर",
+              "n_3nh": "मोहन"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-01",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "p": "सीता के",
+              "n_3nh": "राम",
+              "o": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-02",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-03",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:सीता_के"
+          },
+          {
+            "id": "TEST-N-04",
+            "expected": "reject",
+            "derivable": true,
+            "n_readings": 1,
+            "roles": {
+              "n_3nh": "राम",
+              "o": "किताब"
+            },
+            "failure_reason": null
+          },
+          {
+            "id": "TEST-N-05",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:हमरा_के"
+          },
+          {
+            "id": "TEST-N-06",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:बच्चा_के"
+          },
+          {
+            "id": "TEST-N-07",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:को"
+          },
+          {
+            "id": "TEST-N-08",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "oov_or_unlicensed_token:ने"
+          },
+          {
+            "id": "TEST-N-09",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "selectional_inanimate_agent_filtered"
+          },
+          {
+            "id": "TEST-N-10",
+            "expected": "reject",
+            "derivable": false,
+            "n_readings": 0,
+            "roles": null,
+            "failure_reason": "cp_marker_on_noun:चिट्ठी_के"
+          }
+        ]
+      },
+      {
+        "model": "SOV-positional",
+        "pos_covered": 16,
+        "pos_total": 16,
+        "coverage": 1.0,
+        "neg_false_accept": null,
+        "neg_total": 10,
+        "false_accept_rate": null,
+        "precision": null,
+        "role_acc_any_reading": 0.1875,
+        "role_ok": 3,
+        "role_total": 16,
+        "mean_readings": 1.0,
+        "ambig_pct": 0.0,
+        "note": "Accepts every string blindly (cannot reject ungrammaticality or scramble)"
+      }
+    ]
+  },
+  "unseen_authentic_corpus_oov_audit": {
+    "n_sentences": 20,
+    "n_iitbhu": 10,
+    "n_ud_bhtb": 10,
+    "end_to_end_derivable": 0,
+    "end_to_end_coverage": 0.0,
+    "failed_due_to_oov": 20,
+    "failed_due_to_syntax_in_lexicon": 0,
+    "token_oov_rate": 0.8346,
+    "honest_note": "Zero held-out corpus tokens were added to lexicon_v2.py; this measures the real gap between a closed-lexicon formal grammar and open-domain Bhojpuri text before a morphological analyzer / supertagger is trained.",
+    "items": [
+      {
+        "id": "TEST-IIT-01",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=1 lines=295-309",
+        "original_sentence": "इहवाँ जिनिगी के कुछ मोल नइखे ।",
+        "n_tokens": 6,
+        "n_oov": 5,
+        "oov_sample": [
+          "इहवाँ",
+          "जिनिगी",
+          "कुछ",
+          "मोल",
+          "नइखे"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:इहवाँ"
+      },
+      {
+        "id": "TEST-IIT-02",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=2 lines=23084-23101",
+        "original_sentence": "किछु कीने बेसाहे के होखे त बोल ।",
+        "n_tokens": 7,
+        "n_oov": 6,
+        "oov_sample": [
+          "किछु",
+          "कीने",
+          "बेसाहे",
+          "होखे",
+          "त"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:किछु"
+      },
+      {
+        "id": "TEST-IIT-03",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=4 lines=30169-30184",
+        "original_sentence": "अब डकौतिया जी के कइसे भेंट होखो ।",
+        "n_tokens": 7,
+        "n_oov": 5,
+        "oov_sample": [
+          "डकौतिया",
+          "जी",
+          "कइसे",
+          "भेंट",
+          "होखो"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:डकौतिया"
+      },
+      {
+        "id": "TEST-IIT-04",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=5 lines=50371-50387",
+        "original_sentence": "भलही जान दे देबे के पड़े ।",
+        "n_tokens": 6,
+        "n_oov": 5,
+        "oov_sample": [
+          "भलही",
+          "जान",
+          "दे",
+          "देबे",
+          "पड़े"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:भलही"
+      },
+      {
+        "id": "TEST-IIT-05",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=7 lines=65957-65972",
+        "original_sentence": "एगो पुरान मोटर खरीद के आ गइल ।",
+        "n_tokens": 7,
+        "n_oov": 6,
+        "oov_sample": [
+          "एगो",
+          "पुरान",
+          "मोटर",
+          "खरीद",
+          "आ"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:एगो"
+      },
+      {
+        "id": "TEST-IIT-06",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=8 lines=71746-71759",
+        "original_sentence": "लइकन के विशेष लाभ होई ।",
+        "n_tokens": 5,
+        "n_oov": 4,
+        "oov_sample": [
+          "लइकन",
+          "विशेष",
+          "लाभ",
+          "होई"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:लइकन"
+      },
+      {
+        "id": "TEST-IIT-07",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=9 lines=83151-83165",
+        "original_sentence": "सभ दुखन से मुक्ति पा गइलें ।",
+        "n_tokens": 6,
+        "n_oov": 4,
+        "oov_sample": [
+          "दुखन",
+          "मुक्ति",
+          "पा",
+          "गइलें"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:दुखन"
+      },
+      {
+        "id": "TEST-IIT-08",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=11 lines=104654-104671",
+        "original_sentence": "बाबा के आवाज बड़ा डूबल डूबल रहे ।",
+        "n_tokens": 7,
+        "n_oov": 6,
+        "oov_sample": [
+          "बाबा",
+          "आवाज",
+          "बड़ा",
+          "डूबल",
+          "डूबल"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:बाबा"
+      },
+      {
+        "id": "TEST-IIT-09",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=13 lines=135646-135660",
+        "original_sentence": "उड़ि जाता पंछी बसेरा छोड़ि के ।",
+        "n_tokens": 6,
+        "n_oov": 5,
+        "oov_sample": [
+          "उड़ि",
+          "जाता",
+          "पंछी",
+          "बसेरा",
+          "छोड़ि"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:उड़ि"
+      },
+      {
+        "id": "TEST-IIT-10",
+        "provenance": "unseen_iitbhu_corpus",
+        "source_location": "bhojpuri-chunked-ver-1.3.txt doc_seq=15 lines=158723-158737",
+        "original_sentence": "एहवाती मेहरारू के चूरी सुहाग ह .",
+        "n_tokens": 6,
+        "n_oov": 5,
+        "oov_sample": [
+          "एहवाती",
+          "मेहरारू",
+          "चूरी",
+          "सुहाग",
+          "ह"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:एहवाती"
+      },
+      {
+        "id": "TEST-BHTB-01",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-10",
+        "original_sentence": "आईं आ सपरिवार आईं ।",
+        "n_tokens": 4,
+        "n_oov": 4,
+        "oov_sample": [
+          "आईं",
+          "आ",
+          "सपरिवार",
+          "आईं"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:आईं"
+      },
+      {
+        "id": "TEST-BHTB-02",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-59",
+        "original_sentence": "बंदा पहिले अपना बिआह में अझूराला ।",
+        "n_tokens": 6,
+        "n_oov": 6,
+        "oov_sample": [
+          "बंदा",
+          "पहिले",
+          "अपना",
+          "बिआह",
+          "में"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:बंदा"
+      },
+      {
+        "id": "TEST-BHTB-03",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-69",
+        "original_sentence": "प्रियंका चोपड़ा के बिआह होखो ।",
+        "n_tokens": 5,
+        "n_oov": 4,
+        "oov_sample": [
+          "प्रियंका",
+          "चोपड़ा",
+          "बिआह",
+          "होखो"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:प्रियंका"
+      },
+      {
+        "id": "TEST-BHTB-04",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f1-93",
+        "original_sentence": "इटली के नागरिकता शायद आजु ले नइखी छोड़ले ।",
+        "n_tokens": 8,
+        "n_oov": 6,
+        "oov_sample": [
+          "इटली",
+          "नागरिकता",
+          "शायद",
+          "ले",
+          "नइखी"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:इटली"
+      },
+      {
+        "id": "TEST-BHTB-05",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-15",
+        "original_sentence": "दोसर विशेषता बा लेखक के व्यंग्य - विनोद के प्रवृत्ति ।",
+        "n_tokens": 9,
+        "n_oov": 7,
+        "oov_sample": [
+          "दोसर",
+          "विशेषता",
+          "बा",
+          "लेखक",
+          "व्यंग्य"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:दोसर"
+      },
+      {
+        "id": "TEST-BHTB-06",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-34",
+        "original_sentence": "अतने ना ओकराके तीन बोतल खूनो दिहले ।",
+        "n_tokens": 7,
+        "n_oov": 7,
+        "oov_sample": [
+          "अतने",
+          "ना",
+          "ओकराके",
+          "तीन",
+          "बोतल"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:अतने"
+      },
+      {
+        "id": "TEST-BHTB-07",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-45",
+        "original_sentence": "ऊ जापान गइल रहन ।",
+        "n_tokens": 4,
+        "n_oov": 3,
+        "oov_sample": [
+          "जापान",
+          "गइल",
+          "रहन"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:जापान"
+      },
+      {
+        "id": "TEST-BHTB-08",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-82",
+        "original_sentence": "आजुओ लेखक लोगन पर से लोगन के भरोसा नइखे हटल ।",
+        "n_tokens": 10,
+        "n_oov": 8,
+        "oov_sample": [
+          "आजुओ",
+          "लेखक",
+          "लोगन",
+          "पर",
+          "लोगन"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:आजुओ"
+      },
+      {
+        "id": "TEST-BHTB-09",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-118",
+        "original_sentence": "हर हप्ता एगो खम्भा खड़ा कइल आसान ना होखे ।",
+        "n_tokens": 9,
+        "n_oov": 9,
+        "oov_sample": [
+          "हर",
+          "हप्ता",
+          "एगो",
+          "खम्भा",
+          "खड़ा"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:हर"
+      },
+      {
+        "id": "TEST-BHTB-10",
+        "provenance": "unseen_ud_bhtb_corpus",
+        "source_location": "bho_bhtb-ud-test.conllu sent_id=f2-141",
+        "original_sentence": "अब रउए बता दीं कि हम कहाँ जाईं ।",
+        "n_tokens": 8,
+        "n_oov": 6,
+        "oov_sample": [
+          "रउए",
+          "बता",
+          "दीं",
+          "कि",
+          "कहाँ"
+        ],
+        "derivable": false,
+        "failure_reason": "oov_or_unlicensed_token:रउए"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+# Machine-Verified Pregroup v2 Proof Traces
+
+## D&S (2019) Hindi OSV
+Grammar: `hindi_karaka` | Tokens: `गाना टीना ने गाया` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'n': 'टीना ने', 'o': 'गाना'}` (precyclic=4, extrap=0)
+Lexical types: गाना:N | टीना:N | ने:ne:κ1(ERG) | गाया:V_erg_trans
+Stage 1:
+  - S1_BARE[गाना]: o (PO:n<=o)
+  - S1_PP[टीना ने/ne:κ1(ERG)]: n · n^r · n -> n [n·n^r->1]
+  - S1_VERB[गाया]: o^r · n^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (2 locked args, 2 verb slots)  ==>  o · n · o^r · n^r · s
+  - [LL-SLOT] (o^r · n^r) ;ll (n^r · o^l) [D&S Eq.7]  ==>  o · o^l · s
+  - [RR-WRAP] (o · (o^l · s)) ;rr ((o^r · s^rr[o]) · o) [D&S Eq.8]  ==>  o^r · s^rr[o] · o
+  - [LL-DISCH] (o^r · s^rr[o]) ;ll (s^rr · o^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+
+## D&S (2019) Hindi OISV
+Grammar: `hindi_karaka` | Tokens: `किताब सीता को राम ने दी` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'n': 'राम ने', 'o': 'किताब', 'p': 'सीता को'}` (precyclic=5, extrap=0)
+Lexical types: किताब:N | सीता:N | को:ko:κ4(DAT) | राम:N | ने:ne:κ1(ERG) | दी:V_erg_ditrans
+Stage 1:
+  - S1_BARE[किताब]: o (PO:n<=o)
+  - S1_PP[सीता को/ko:κ4(DAT)]: n · n^r · p -> p [n·n^r->1]
+  - S1_PP[राम ने/ne:κ1(ERG)]: n · n^r · n -> n [n·n^r->1]
+  - S1_VERB[दी]: o^r · p^r · n^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  o · p · n · o^r · p^r · n^r · s
+  - [LL-SLOT] (p^r · n^r) ;ll (n^r · p^l) [D&S Eq.7]  ==>  o · p · n · o^r · n^r · p^l · s
+  - [LL-SLOT] (o^r · n^r) ;ll (n^r · o^l) [D&S Eq.7]  ==>  o · p · o^l · p^l · s
+  - [RR-WRAP] (p · (o^l · p^l · s)) ;rr ((o^r · p^r · s^rr[p]) · p) [D&S Eq.8]  ==>  p^r · s^rr[p] · p
+  - [LL-DISCH] (p^r · s^rr[p]) ;ll (s^rr · p^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+
+## Bhojpuri Ditransitive OISV
+Grammar: `bho_poly_ke+anim` | Tokens: `किताब सीता के राम देलस` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'n_3nh': 'राम', 'o': 'किताब', 'p': 'सीता के'}` (precyclic=5, extrap=0)
+Lexical types: किताब:N(3nh) | सीता:N(3nh) | के:ke:DAT(κ4) | राम:N(3nh) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_BARE[किताब]: o (PO:n_3nh<=o)
+  - S1_PP[सीता के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_BARE[राम]: n_3nh (LEX)
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  o · p · n_3nh · o^r · p^r · n_3nh^r · s
+  - [LL-SLOT] (p^r · n_3nh^r) ;ll (n_3nh^r · p^l) [D&S Eq.7]  ==>  o · p · n_3nh · o^r · n_3nh^r · p^l · s
+  - [LL-SLOT] (o^r · n_3nh^r) ;ll (n_3nh^r · o^l) [D&S Eq.7]  ==>  o · p · o^l · p^l · s
+  - [RR-WRAP] (p · (o^l · p^l · s)) ;rr ((o^r · p^r · s^rr[p]) · p) [D&S Eq.8]  ==>  p^r · s^rr[p] · p
+  - [LL-DISCH] (p^r · s^rr[p]) ;ll (s^rr · p^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+
+## Bhojpuri Ditransitive SOIV
+Grammar: `bho_poly_ke+anim` | Tokens: `राम किताब सीता के देलस` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'o': 'किताब', 'n_3nh': 'राम', 'p': 'सीता के'}` (precyclic=6, extrap=0)
+Lexical types: राम:N(3nh) | किताब:N(3nh) | सीता:N(3nh) | के:ke:DAT(κ4) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_BARE[राम]: n_3nh (LEX)
+  - S1_BARE[किताब]: o (PO:n_3nh<=o)
+  - S1_PP[सीता के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  n_3nh · o · p · o^r · p^r · n_3nh^r · s
+  - [RR-ARG] (o · p) ;rr (p^rr · o) [D&S Eq.8]  ==>  n_3nh · p^rr · p^r · n_3nh^r · s
+  - [LL-SLOT] (p^r · n_3nh^r) ;ll (n_3nh^r · p^l) [D&S Eq.7]  ==>  n_3nh · p^rr · n_3nh^r · p^l · s
+  - [LL-SLOT] (p^rr · n_3nh^r) ;ll (n_3nh^r · p) [D&S Eq.7]  ==>  p · p^l · s
+  - [RR-WRAP] (p · (p^l · s)) ;rr ((p^r · s^rr[p]) · p) [D&S Eq.8]  ==>  p^r · s^rr[p] · p
+  - [LL-DISCH] (p^r · s^rr[p]) ;ll (s^rr · p^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+
+## Bhojpuri Ditransitive OSIV
+Grammar: `bho_poly_ke+anim` | Tokens: `किताब राम सीता के देलस` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'p': 'सीता के', 'o': 'किताब', 'n_3nh': 'राम'}` (precyclic=2, extrap=0)
+Lexical types: किताब:N(3nh) | राम:N(3nh) | सीता:N(3nh) | के:ke:DAT(κ4) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_BARE[किताब]: o (PO:n_3nh<=o)
+  - S1_BARE[राम]: n_3nh (LEX)
+  - S1_PP[सीता के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  o · n_3nh · p · o^r · p^r · n_3nh^r · s
+  - [LL-ARG] (o · n_3nh) ;ll (n_3nh · o^ll) [D&S Eq.7]  ==>  n_3nh · o^ll · p · o^r · p^r · n_3nh^r · s
+  - [LL-SLOT] (o^r · p^r) ;ll (p^r · o^l) [D&S Eq.7]  ==>  s
+
+## Bhojpuri Ditransitive IOSV
+Grammar: `bho_poly_ke+anim` | Tokens: `सीता के किताब राम देलस` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'o': 'किताब', 'p': 'सीता के', 'n_3nh': 'राम'}` (precyclic=2, extrap=0)
+Lexical types: सीता:N(3nh) | के:ke:DAT(κ4) | किताब:N(3nh) | राम:N(3nh) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_PP[सीता के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_BARE[किताब]: o (PO:n_3nh<=o)
+  - S1_BARE[राम]: n_3nh (LEX)
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  p · o · n_3nh · o^r · p^r · n_3nh^r · s
+  - [RR-ARG] (o · n_3nh) ;rr (n_3nh^rr · o) [D&S Eq.8]  ==>  p · n_3nh^rr · p^r · n_3nh^r · s
+  - [LL-SLOT] (n_3nh^rr · p^r) ;ll (p^r · n_3nh) [D&S Eq.7]  ==>  s
+
+## Bhojpuri Dual-ke Ambiguity
+Grammar: `bho_poly_ke+anim` | Tokens: `राम के भाई सोहन के किताब देलस` | Derivable: `True` | n_readings: `2`
+### Reading 1: roles=`{'o': 'सोहन के किताब', 'n_3nh': 'भाई', 'p': 'राम के'}` (precyclic=4, extrap=0)
+Lexical types: राम:N(3nh) | के:ke:DAT(κ4) | भाई:N(3nh) | सोहन:N(3nh) | के:ke:GEN(κ6) | किताब:N(3nh) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_PP[राम के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_BARE[भाई]: n_3nh (LEX)
+  - S1_GEN[सोहन के किताब]: n · n^r · n · n^l · n -> n [n·n^r->1, n^l·n->1]
+  - S1_TYPE[o via PO:n_3nh<=o]
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  p · n_3nh · p^r · n_3nh^r · s
+  - [LL-SLOT] (p^r · n_3nh^r) ;ll (n_3nh^r · p^l) [D&S Eq.7]  ==>  p · p^l · s
+  - [RR-WRAP] (p · (p^l · s)) ;rr ((p^r · s^rr[p]) · p) [D&S Eq.8]  ==>  p^r · s^rr[p] · p
+  - [LL-DISCH] (p^r · s^rr[p]) ;ll (s^rr · p^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+### Reading 2: roles=`{'o': 'किताब', 'p': 'सोहन के', 'n_3nh': 'राम के भाई'}` (precyclic=0, extrap=0)
+Lexical types: राम:N(3nh) | के:ke:GEN(κ6) | भाई:N(3nh) | सोहन:N(3nh) | के:ke:DAT(κ4) | किताब:N(3nh) | देलस:V_3nh_ditrans
+Stage 1:
+  - S1_GEN[राम के भाई]: n · n^r · n · n^l · n -> n [n·n^r->1, n^l·n->1]
+  - S1_TYPE[n_3nh via LEX]
+  - S1_PP[सोहन के/ke:DAT(κ4)]: n · n^r · p -> p [n·n^r->1]
+  - S1_BARE[किताब]: o (PO:n_3nh<=o)
+  - S1_VERB[देलस]: o^r · p^r · n_3nh^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (3 locked args, 3 verb slots)  ==>  s
+
+## Bhojpuri Plural Clitic N+PL+ke
+Grammar: `bho_poly_ke+anim` | Tokens: `हम लड़का लोग के देखनी` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'o': 'लड़का लोग के', 'n_1sg': 'हम'}` (precyclic=0, extrap=0)
+Lexical types: हम:N(1sg) | लड़का:N(3nh) | लोग:PL(n^r·n) | के:ke:DOM(κ2) | देखनी:V_1sg_trans_dom
+Stage 1:
+  - S1_BARE[हम]: n_1sg (LEX)
+  - S1_PP[लड़का लोग के/ke:DOM(κ2)]+PL(लोग): n · n^r · o -> o [n·n^r->1]
+  - S1_VERB[देखनी]: o^r · n_1sg^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (2 locked args, 2 verb slots)  ==>  s
+
+## Bhojpuri Experiencer ke (scrambled)
+Grammar: `bho_poly_ke+anim` | Tokens: `भूख हमरा के लागल_बा` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'exp': 'हमरा के', 'n_nom': 'भूख'}` (precyclic=4, extrap=0)
+Lexical types: भूख:N(3nh) | हमरा:N(1sg) | के:ke:EXP | लागल_बा:V_exp
+Stage 1:
+  - S1_BARE[भूख]: n_nom (PO:n_3nh<=n_nom)
+  - S1_PP[हमरा के/ke:EXP]: n · n^r · exp -> exp [n·n^r->1]
+  - S1_VERB[लागल_बा]: n_nom^r · exp^r · s
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (2 locked args, 2 verb slots)  ==>  n_nom · exp · n_nom^r · exp^r · s
+  - [LL-SLOT] (n_nom^r · exp^r) ;ll (exp^r · n_nom^l) [D&S Eq.7]  ==>  n_nom · n_nom^l · s
+  - [RR-WRAP] (n_nom · (n_nom^l · s)) ;rr ((n_nom^r · s^rr[n_nom]) · n_nom) [D&S Eq.8]  ==>  n_nom^r · s^rr[n_nom] · n_nom
+  - [LL-DISCH] (n_nom^r · s^rr[n_nom]) ;ll (s^rr · n_nom^l) [scoped discharge]  ==>  s^rr
+  - [UNIT-LL] (s^rr · 1) ;ll (1 · s)  ==>  s
+
+## Bhojpuri Marked Postverbal O (E1=True)
+Grammar: `bho_poly_ke+anim+E1` | Tokens: `बाप थम्हवलन पान के बीड़ा` | Derivable: `True` | n_readings: `1`
+### Reading 1: roles=`{'n_3h': 'बाप', 'o': 'पान के बीड़ा'}` (precyclic=0, extrap=1)
+Lexical types: बाप:N(3h) | थम्हवलन:V_3h_trans | पान:N(3nh) | के:ke:GEN(κ6) | बीड़ा:N(3nh)
+Stage 1:
+  - S1_BARE[बाप]: n_3h (LEX)
+  - S1_VERB[थम्हवलन]: o^r · n_3h^r · s
+  - S1_GEN[पान के बीड़ा]: n · n^r · n · n^l · n -> n [n·n^r->1, n^l·n->1]
+  - S1_TYPE[o via PO:n_3nh<=o]
+Stage 2 (exact type-level rewrites):
+  - [INIT] Stage-2 start (2 locked args, 2 verb slots)  ==>  n_3h · o^r · n_3h^r · s · o
+  - [EXTRAPOSE-E1] (o^r ... s) => (... s · o^l) [marked postverbal extraposition]  ==>  s
+
+## NEGATIVE: Prohibited SVO (E1=False)
+Grammar: `bho_poly_ke+anim` | Tokens: `राम पढ़लस किताब` | Derivable: `False` | n_readings: `0`
+Failure reason: `selectional_inanimate_agent_filtered`
+Diagnostics: `["type_mismatch:args={'n_3nh': 1, 'n_nom': 1}_vs_verb_slots={'o': 1, 'n_3nh': 1}", 'no_type_level_proof_to_s:reduced_start=n_3nh · o^r · n_3nh^r · s · o visited=4']`
+
+## NEGATIVE: Plural-after-ke violation
+Grammar: `bho_poly_ke+anim` | Tokens: `हम लड़का के लोग देखनी` | Derivable: `False` | n_readings: `0`
+Failure reason: `cp_marker_on_noun:लड़का_के`
+
+## NEGATIVE: Agreement mismatch
+Grammar: `bho_poly_ke+anim` | Tokens: `हम रउआ के देखलस` | Derivable: `False` | n_readings: `0`
+Failure reason: `cp_marker_on_noun:रउआ_के`
+Diagnostics: `["type_mismatch:args={'n_1sg': 1, 'o': 1}_vs_verb_slots={'o': 1, 'n_3nh': 1}", "type_mismatch:args={'n_nom': 1, 'o': 1}_vs_verb_slots={'o': 1, 'n_3nh': 1}"]`

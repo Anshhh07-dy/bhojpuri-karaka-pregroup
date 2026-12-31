@@ -5,3 +5,16 @@ __pycache__/
 *.swp
 bhojpuri_public_data/
 bhojpuri_qnlp_outputs/
+
+# Private blinding keys, unblinding mappings, and confidential participant data
+data/v2_blinded/blind_key_PRIVATE.csv
+data/v2_blinded/paired_pass2_key_PRIVATE.csv
+data/v2_blinded/reclassified_190_audit.csv
+*_PRIVATE.csv
+*_PRIVATE.*
+data/v2_blinded/*_completed*.csv
+data/v2_blinded/*_raw*.csv
+data/v2_blinded/annotator_metadata_filled*.csv
+data/v2_blinded/pilot_iaa_results/
+data/v2_blinded/iaa_results/
+
